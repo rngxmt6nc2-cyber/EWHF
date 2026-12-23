@@ -1,0 +1,153 @@
+{
+  "id": "gratin-dauphinois",
+  "title": "Gratin Dauphinois",
+  "section": "",
+  "sortOrder": 0,
+  "category": "Vegetables & Sides",
+  "displayCategory": "Vegetables & Sides",
+  "cScale": 5,
+  "ldlActive": false,
+  "cScaleSummary": "C5 for the entire batch based on the pint of heavy cream alone. The recipe does not specify a serving count, so this rating applies to the whole dish.",
+  "ldlActiveSummary": "The heavy cream, butter and Gruyère contribute saturated fat.",
+  "yield": 1,
+  "yieldUnit": "batch",
+  "tags": [
+    "Dauphinois Gratin",
+    "potatoes",
+    "French",
+    "steam oven"
+  ],
+  "intro": "",
+  "ingredientGroups": [
+    {
+      "title": "Ingredients",
+      "items": [
+        {
+          "id": "potatoes",
+          "amount": 2,
+          "unit": "large",
+          "item": "Yukon Gold potatoes",
+          "prep": ""
+        },
+        {
+          "id": "onion",
+          "amount": 1,
+          "unit": "",
+          "item": "large, sweet onion",
+          "prep": ""
+        },
+        {
+          "id": "cream",
+          "amount": 1,
+          "unit": "pint",
+          "item": "heavy creme",
+          "prep": ""
+        },
+        {
+          "id": "garlic",
+          "amount": 0,
+          "unit": "3-4",
+          "item": "garlic cloves",
+          "prep": "smashed"
+        },
+        {
+          "id": "nutmeg",
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "freshly grated nutmeg",
+          "prep": ""
+        },
+        {
+          "id": "seasoning",
+          "amount": 0,
+          "unit": "",
+          "item": "Salt and freshly ground black pepper",
+          "prep": ""
+        },
+        {
+          "id": "thyme",
+          "amount": 0,
+          "unit": "",
+          "item": "Fresh thyme",
+          "prep": ""
+        },
+        {
+          "id": "butter",
+          "amount": 0,
+          "unit": "",
+          "item": "Butter",
+          "prep": ""
+        },
+        {
+          "id": "gruyere",
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "grated Gruyère cheese",
+          "prep": ""
+        }
+      ]
+    }
+  ],
+  "miseEnPlace": [
+    "3-4 garlic cloves, smashed",
+    "½ tsp freshly grated nutmeg",
+    "½ cup grated Gruyère cheese"
+  ],
+  "stepGroups": [
+    {
+      "title": "Infuse the Creme:",
+      "items": [
+        "In a saucepan, combine the heavy cream, garlic, nutmeg, salt, and pepper.",
+        "Scald the creme, then remove from heat.",
+        "Let it sit for at least 10 minutes to infuse the garlic flavor; it can rest all the while you prepare the rest of the potatoes)"
+      ]
+    },
+    {
+      "title": "Prepare the Potatoes & Onions:",
+      "items": [
+        "Peel the potatoes and slice them ⅛ inch thick on a mandoline.",
+        "Keep them in cold water to prevent browning but dry them thoroughly before layering.",
+        "Slice the onion very thinly (thinner than the potatoes). This is hard to do on a mandoline. You will have to kind of spin the onion the last ¼ slice each time. You won’t be able to slice the entire onion; you won’t need all of it anyway."
+      ]
+    },
+    {
+      "title": "Prepare the Baking Dish:",
+      "items": [
+        "Preheat the steam oven to 425°F (Convection humid).",
+        "Grease a baking dish with butter."
+      ]
+    },
+    {
+      "title": "Layer the Potatoes:",
+      "items": [
+        "Arrange a layer of potatoes in the dish, slightly overlapping. Season lightly with salt and pepper. Then add a layer of onion slices and sprinkle with fresh thyme leaves.",
+        "Repeat until all potatoes are used, ensuring an even distribution. Make the last layer potatoes only."
+      ]
+    },
+    {
+      "title": "Add the Cream Mixture:",
+      "items": [
+        "Remove the garlic from the cream mixture.",
+        "Pour the cream evenly over the potatoes, ensuring the liquid just covers the top layer."
+      ]
+    },
+    {
+      "title": "Bake the Gratin:",
+      "items": [
+        "Place the dish in the oven and bake for about 30-45 minutes, or until the potatoes are tender and the top is golden brown."
+      ]
+    },
+    {
+      "title": "Gratin:",
+      "items": [
+        "Sprinkle Gruyère over the top and blast under a broiler."
+      ]
+    },
+    {
+      "title": "Rest and Serve:",
+      "items": [
+        "Allow the gratin to rest for 10 minutes before serving. This helps the cream thicken and makes it easier to cut."
+      ]
+    }
+  ]
+}
