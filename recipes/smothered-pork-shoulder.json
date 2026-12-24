@@ -1,0 +1,218 @@
+{
+  "id": "smothered-pork-shoulder",
+  "title": "Smothered Pork Shoulder",
+  "section": "",
+  "sortOrder": 0,
+  "category": "Mains",
+  "displayCategory": "Mains",
+  "cScale": 3,
+  "ldlActive": false,
+  "cScaleSummary": "C3 · An estimated 120 to 145 mg of cholesterol per serving, primarily from the pork shoulder and its drippings.",
+  "ldlActiveSummary": "Boston butt and rendered pork fat form the base of the dish.",
+  "yield": 6,
+  "yieldUnit": "servings",
+  "tags": [],
+  "intro": "Thick pieces of pork shoulder braise slowly in a dark onion gravy until you can cut them with a spoon. The onions soften into copper-brown ribbons, and a toasted roux gives the gravy just enough body to cling to the pork. Green bell pepper, coarse black pepper and a little cayenne round out the finish. Allow about 4 to 5 hours, mostly for the braise.",
+  "ingredientGroups": [
+    {
+      "title": "Trim, Season, and Sear the Pork",
+      "items": [
+        {
+          "id": "pork-shoulder",
+          "amount": 2.5,
+          "unit": "lb",
+          "item": "boneless Boston butt",
+          "prep": "trimmed weight, reserve clean fat trimmings"
+        },
+        {
+          "id": "pork-salt",
+          "amount": 10,
+          "unit": "g",
+          "item": "kosher salt",
+          "prep": ""
+        },
+        {
+          "id": "pork-pepper",
+          "amount": 0.75,
+          "unit": "tsp",
+          "item": "coarse black pepper",
+          "prep": ""
+        },
+        {
+          "id": "cayenne",
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "ground cayenne",
+          "prep": ""
+        },
+        {
+          "id": "searing-oil",
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "canola oil",
+          "prep": "plus more if needed to supplement the rendered fat"
+        }
+      ]
+    },
+    {
+      "title": "Brown the Vegetables",
+      "items": [
+        {
+          "id": "onion-fat",
+          "amount": 2,
+          "unit": "tsp",
+          "item": "rendered pork fat",
+          "prep": "from the trimmings"
+        },
+        {
+          "id": "onions",
+          "amount": 1,
+          "unit": "lb",
+          "item": "yellow onions",
+          "prep": "peeled weight, sliced pole to pole ¼ inch thick"
+        },
+        {
+          "id": "green-pepper",
+          "amount": 2,
+          "unit": "oz",
+          "item": "green bell pepper",
+          "prep": "trimmed weight, finely diced"
+        },
+        {
+          "id": "celery",
+          "amount": 1.5,
+          "unit": "oz",
+          "item": "celery",
+          "prep": "trimmed weight, finely diced"
+        },
+        {
+          "id": "garlic",
+          "amount": 3,
+          "unit": "cloves",
+          "item": "garlic",
+          "prep": "minced"
+        }
+      ]
+    },
+    {
+      "title": "Make the Roux and Braise",
+      "items": [
+        {
+          "id": "roux-fat",
+          "amount": 2.5,
+          "unit": "tbsp",
+          "item": "rendered pork drippings",
+          "prep": "strained, supplemented with rendered trim fat as needed"
+        },
+        {
+          "id": "flour",
+          "amount": 25,
+          "unit": "g",
+          "item": "all-purpose flour",
+          "prep": ""
+        },
+        {
+          "id": "braise-stock",
+          "amount": 2,
+          "unit": "cups",
+          "item": "unsalted chicken stock",
+          "prep": "divided"
+        },
+        {
+          "id": "worcestershire",
+          "amount": 1.5,
+          "unit": "tsp",
+          "item": "Lea & Perrins Original Worcestershire sauce",
+          "prep": "contains anchovies and added sugar"
+        },
+        {
+          "id": "thyme",
+          "amount": 3,
+          "unit": "sprigs",
+          "item": "fresh thyme",
+          "prep": ""
+        },
+        {
+          "id": "bay",
+          "amount": 1,
+          "unit": "",
+          "item": "dried bay leaf",
+          "prep": ""
+        }
+      ]
+    },
+    {
+      "title": "Finish the Gravy",
+      "items": [
+        {
+          "id": "finish-stock",
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "unsalted chicken stock",
+          "prep": "as needed to adjust the gravy"
+        },
+        {
+          "id": "vinegar",
+          "amount": 1,
+          "unit": "tsp",
+          "item": "apple cider vinegar",
+          "prep": ""
+        },
+        {
+          "id": "gravy-pepper",
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "coarse black pepper",
+          "prep": ""
+        },
+        {
+          "id": "gravy-salt",
+          "amount": 1,
+          "unit": "g",
+          "item": "kosher salt",
+          "prep": "up to this amount, to taste"
+        }
+      ]
+    }
+  ],
+  "miseEnPlace": [
+    "Set out a wide 5- to 6-quart Dutch oven with a tight lid, a small saucepan, a fine strainer and a heatproof measuring cup.",
+    "Trim thick seams of fat and silverskin from the shoulder, leaving the marbling. Dice the clean fat trimmings. Cut the pork into two compact pieces per serving, about 1½ inches thick.",
+    "Slice the onions from root to stem so the ribbons hold together. Dice the bell pepper and celery and mince the garlic. Keep the garlic separate."
+  ],
+  "stepGroups": [
+    {
+      "title": "Brown the onions",
+      "items": [
+        "Heat the oven to 300°F. Render the diced fat in the small saucepan over low heat, stirring occasionally, until the solids are golden, about 20 to 30 minutes. Strain and reserve the fat. If the shoulder came closely trimmed, use canola oil to make up any shortfall.",
+        "Measure {{quantity:braise-stock}} unsalted chicken stock. Heat {{quantity:onion-fat}} rendered pork fat in the Dutch oven over medium heat. Add {{quantity:onions}} sliced onions. Cook for 30 to 40 minutes, stirring more often as they darken, until copper brown. If the glaze starts to catch, loosen it with a splash of the measured stock.",
+        "Stir in {{quantity:green-pepper}} diced green bell pepper and {{quantity:celery}} diced celery. Cook for 5 to 6 minutes. Add {{quantity:garlic}} minced garlic and cook for 1 minute. Scrape the vegetables and glaze into a bowl. Wipe the pot clean."
+      ]
+    },
+    {
+      "title": "Sear the pork",
+      "items": [
+        "Pat {{quantity:pork-shoulder}} trimmed pork dry and season with {{quantity:pork-salt}} kosher salt. Mix {{quantity:pork-pepper}} coarse black pepper with {{quantity:cayenne}} cayenne.",
+        "Heat the pot over medium-high heat. Divide {{quantity:searing-oil}} canola oil among batches, using just enough to film the bottom. Sear the pork without crowding, about 3 minutes on each broad face. Transfer to a plate and sprinkle with the pepper mixture.",
+        "Strain the drippings into the measuring cup. Deglaze the pot with a splash of the measured stock, scraping up the browned bits. Pour the liquid over the vegetables. If the fond darkens quickly, do this between batches and let the pot dry before continuing."
+      ]
+    },
+    {
+      "title": "Make the gravy and braise",
+      "items": [
+        "Measure {{quantity:roux-fat}} fat from the drippings, topping up with reserved rendered fat as needed. Warm it in the Dutch oven over medium heat. Whisk in {{quantity:flour}} flour. Stir continuously, reaching into the corners, until the roux smells nutty and turns the color of peanut butter, about 8 to 15 minutes.",
+        "Take the pot off the heat. Slowly whisk in the remaining measured stock, a little at a time, until smooth. Stir in the vegetables, their juices and {{quantity:worcestershire}} Worcestershire sauce. Bring to a gentle simmer.",
+        "Nestle the pork and any plate juices into the gravy in a snug single layer. Tuck in {{quantity:thyme}} fresh thyme and {{quantity:bay}} dried bay leaf. The gravy should come about halfway up the pork. Use a little of the {{quantity:finish-stock}} reserved stock if needed.",
+        "Cover tightly and braise in the oven. Turn the pieces after 1 hour. Start checking at 1 hour 45 minutes, then every 15 minutes, allowing about 2 to 2½ hours total. A fork should slide in easily and a gentle twist should separate a bite while the whole piece still lifts intact."
+      ]
+    },
+    {
+      "title": "Finish the onion gravy",
+      "items": [
+        "Lift the pork onto a warm plate and cover loosely. Discard the thyme stems and bay leaf. Skim excess fat from the gravy.",
+        "Simmer uncovered until the gravy lightly coats a spoon and still pours easily. If too thick, stir in reserved stock a spoonful at a time. Leave the onion ribbons intact.",
+        "Stir in {{quantity:vinegar}} cider vinegar and {{quantity:gravy-pepper}} coarse black pepper. Taste with a bite of pork before adding up to {{quantity:gravy-salt}} kosher salt. Return the pork and its juices to the pot, spoon the gravy over the pieces and warm gently. Serve with plenty of onion gravy."
+      ]
+    }
+  ]
+}
