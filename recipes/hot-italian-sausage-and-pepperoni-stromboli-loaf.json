@@ -7,12 +7,12 @@
   "displayCategory": "Mains",
   "cScale": 3,
   "ldlActive": false,
-  "cScaleSummary": "C3 · Approximately 135 mg of cholesterol per serving, assuming six equal portions, pork sausage and a light coating of egg wash. Meat and cheese brands and the amount of wash used can shift the estimate.",
+  "cScaleSummary": "C3 · Approximately 135 mg of cholesterol per serving, assuming pork sausage and a light coating of egg wash. Meat and cheese brands and the amount of wash used can shift the estimate.",
   "ldlActiveSummary": "The filling centers on pork sausage, pepperoni and three cheeses. The loaf contains no substantial serving of an LDL-lowering ingredient.",
   "yield": 6,
   "yieldUnit": "servings",
   "tags": [],
-  "intro": "Two broad spirals of Italian bread wrap around browned sausage, pepperoni, mushrooms and sweet onions. Pickled jalapeños cut through the richness, and mild black olive rings tuck into the melted provolone and mozzarella. Brush the sesame crust with garlic butter while it’s hot and serve the marinara alongside. One large loaf serves six. For a 7 p.m. dinner, start at 9 a.m. and aim to bake by 5:25 p.m.",
+  "intro": "Two broad spirals of Italian bread wrap around browned sausage, pepperoni, mushrooms and sweet onions. Pickled jalapeños cut through the richness, and mild black olive rings tuck into the melted provolone and mozzarella. Brush the sesame crust with garlic butter while it’s hot and serve the marinara alongside.",
   "ingredientGroups": [
     {
       "title": "Same-day dough",
@@ -280,41 +280,41 @@
   ],
   "stepGroups": [
     {
-      "title": "Mix the dough · 9 a.m.",
+      "title": "Mix the dough",
       "items": [
         "Whisk {{quantity:flour}} bread flour, {{quantity:yeast}} instant yeast and {{quantity:malt}} diastatic barley malt powder in the mixer bowl. Mix in {{quantity:water}} water until no dry flour remains. Cover and rest for 20 minutes.",
         "Add {{quantity:salt}} fine sea salt and gradually work in {{quantity:oil}} olive oil. Knead with the dough hook on medium-low for 7–9 minutes, until a small piece stretches into a thin translucent sheet. Aim for a dough temperature of 75–77°F."
       ]
     },
     {
-      "title": "Let the dough rise · 9:30 a.m.",
+      "title": "Let the dough rise",
       "items": [
-        "Place the dough in the covered container and mark its starting height. At 10:30 and 11:30, stretch one edge up and fold it across the center. Rotate a quarter turn and repeat until all four sides have been folded.",
-        "At about 75°F, let the dough rise until 75–100% larger than its starting volume. Check early in the afternoon. If it’s ready early, refrigerate covered and bring it out about 45 minutes before shaping."
+        "Place the dough in a covered container and mark its starting height. After 1 hour, stretch one edge up and fold it across the center. Rotate a quarter turn and repeat until all four sides have been folded. Cover and repeat the set of folds 1 hour later.",
+        "At about 75°F, allow roughly 6–7 hours total for the first rise, including the folds. Start checking after 4 hours. The dough is ready when its volume has increased by 75–100%. If it’s ready early, refrigerate it covered and bring it out about 45 minutes before shaping."
       ]
     },
     {
-      "title": "Brown and cool the filling · 3 p.m.",
+      "title": "Brown and cool the filling",
       "items": [
-        "Brown {{quantity:sausage}} hot Italian sausage over medium-high heat, breaking it into ¼-inch crumbles. Let the pieces brown between stirs and cook through to 160°F. Transfer to a paper-lined tray. Leave about a tablespoon of fat in the skillet per loaf.",
+        "Begin preparing the filling about 75 minutes before shaping the dough. Brown {{quantity:sausage}} hot Italian sausage over medium-high heat, breaking it into ¼-inch crumbles. Let the pieces brown between stirs and cook through to 160°F. Transfer to a paper-lined tray. Leave about a tablespoon of fat in the skillet per loaf.",
         "Sauté {{quantity:mushrooms}} drained mushrooms in the sausage fat until browned, 5–7 minutes. Add {{quantity:onion}} thinly sliced yellow onion and cook for 8–10 minutes, until golden and the pan is dry. Stir in {{quantity:oregano}} oregano, {{quantity:garlic}} granulated garlic and {{quantity:pepper}} black pepper for the last 30 seconds. Spread on the tray.",
         "Wipe the skillet dry. Warm {{quantity:pepperoni}} pepperoni in batches just until the fat begins to melt. Blot while still pliable. Refrigerate the filling in shallow layers until cool."
       ]
     },
     {
-      "title": "Build the spirals · 4:15 p.m.",
+      "title": "Build the spirals",
       "items": [
-        "For each six servings, make one loaf. Gently roll the dough into a 17 × 22-inch rectangle with a short edge facing you. If it pulls back, cover and rest for 10–15 minutes before continuing.",
+        "For each loaf, gently roll 844 g of dough into a 17 × 22-inch rectangle with a short edge facing you. If it pulls back, cover and rest for 10–15 minutes before continuing.",
         "Leave an inch bare on each side and 2 inches at the far edge. Lay down {{quantity:provolone}} provolone, then the pepperoni. Scatter half of the {{quantity:mozzarella}} shredded mozzarella over the meat.",
         "Spread the sausage, mushrooms and onions evenly. Scatter {{quantity:olives}} black olive rings and {{quantity:jalapenos}} chopped pickled jalapeños across the filling. Finish with the remaining mozzarella and {{quantity:romano}} Romano.",
         "Fold the side margins inward. Fold the near edge over the first 3 inches of filling to form a broad, flat center. Roll away from you for about two broad turns, guiding the filling inward without squeezing the dough. Dampen the bare edge, pinch the seam shut and tuck the ends under. Set seam-side down on the lined baking sheet."
       ]
     },
     {
-      "title": "Proof and bake · 4:45 p.m.",
+      "title": "Proof and bake",
       "items": [
-        "Cover loosely and proof for 30–45 minutes, until visibly puffy. Heat the oven to 375°F conventional or 350°F on Wolf CSO Convection without steam. Position a rack just below center.",
-        "Around 5:25 p.m., beat {{quantity:egg}} large egg with {{quantity:wash}} water. Brush a thin coat over the loaf, discard excess wash and sprinkle with {{quantity:sesame}} sesame seeds. Cut four diagonal vents just through the outer dough.",
+        "Cover loosely and proof for 30–45 minutes, until visibly puffy. While the loaf proofs, preheat the oven to 375°F conventional or 350°F convection without steam. Position a rack just below center.",
+        "Once the loaf is puffy, beat {{quantity:egg}} large egg with {{quantity:wash}} water. Brush a thin coat over the loaf, discard excess wash and sprinkle with {{quantity:sesame}} sesame seeds. Cut four diagonal vents just through the outer dough.",
         "Bake for 50–65 minutes, rotating halfway through. Tent loosely with foil if the crust darkens early. Probe sideways into the innermost bread spiral in several places, avoiding melted cheese. Aim for 195–200°F in the dough. Allow extra time if needed."
       ]
     },
