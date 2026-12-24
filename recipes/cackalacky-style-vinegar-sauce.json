@@ -1,0 +1,105 @@
+{
+  "id": "cackalacky-style-vinegar-sauce",
+  "title": "Cackalacky-Style Vinegar Sauce",
+  "section": "",
+  "sortOrder": 0,
+  "category": "Sauces & Bases",
+  "displayCategory": "Sauces & Bases",
+  "cScale": 0,
+  "ldlActive": false,
+  "cScaleSummary": "C0 · The sauce contains an estimated 0 mg of cholesterol per tablespoon.",
+  "ldlActiveSummary": "A tablespoon of this sauce provides too little fiber to qualify as LDL Active.",
+  "yield": 16,
+  "yieldUnit": "servings",
+  "tags": [
+    "Barbecue",
+    "Vinegar sauce"
+  ],
+  "intro": "Apple cider vinegar gives this sauce a sharp tang. Crushed red pepper, black pepper and cayenne bring the heat. The original batch makes approximately 1 cup, or 16 one-tablespoon servings.",
+  "ingredientGroups": [
+    {
+      "title": "Vinegar sauce",
+      "items": [
+        {
+          "id": "vinegar",
+          "amount": 0.75,
+          "unit": "cup",
+          "item": "apple cider vinegar",
+          "prep": "5% acidity"
+        },
+        {
+          "id": "water",
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "water",
+          "prep": ""
+        },
+        {
+          "id": "flakes",
+          "amount": 2,
+          "unit": "tsp",
+          "item": "crushed red pepper flakes",
+          "prep": ""
+        },
+        {
+          "id": "paprika",
+          "amount": 1,
+          "unit": "tsp",
+          "item": "sweet paprika",
+          "prep": ""
+        },
+        {
+          "id": "pepper",
+          "amount": 0.75,
+          "unit": "tsp",
+          "item": "finely ground black pepper",
+          "prep": ""
+        },
+        {
+          "id": "cayenne",
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "ground cayenne",
+          "prep": ""
+        },
+        {
+          "id": "salt",
+          "amount": 1,
+          "unit": "tsp",
+          "item": "fine sea salt",
+          "prep": "approximately 6 g per teaspoon"
+        },
+        {
+          "id": "honey",
+          "amount": 1,
+          "unit": "tsp",
+          "item": "mild honey",
+          "prep": ""
+        },
+        {
+          "id": "xanthan",
+          "amount": 0.15,
+          "unit": "g",
+          "item": "xanthan gum",
+          "prep": "measured with a precision scale"
+        }
+      ]
+    }
+  ],
+  "miseEnPlace": [
+    "Set out a small saucepan with a lid, an immersion blender and a clean jar.",
+    "Weigh the xanthan gum separately on a precision scale."
+  ],
+  "stepGroups": [
+    {
+      "title": "Make the sauce",
+      "items": [
+        "Combine {{quantity:vinegar}} apple cider vinegar, {{quantity:water}} water, {{quantity:flakes}} crushed red pepper flakes, {{quantity:paprika}} sweet paprika, {{quantity:pepper}} finely ground black pepper, {{quantity:cayenne}} ground cayenne and {{quantity:salt}} fine sea salt in a small saucepan.",
+        "Heat just until steaming. Remove from the heat, cover and steep for 20 minutes.",
+        "Stir in {{quantity:honey}} mild honey and let cool.",
+        "With an immersion blender running, sprinkle in {{quantity:xanthan}} xanthan gum gradually. Blend briefly to disperse it, leaving some pepper flakes intact.",
+        "Transfer to a clean jar and refrigerate for 48 hours before judging it. Shake before serving."
+      ]
+    }
+  ]
+}
