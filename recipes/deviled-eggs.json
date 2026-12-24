@@ -8,12 +8,10 @@
   "cScale": 2,
   "ldlActive": false,
   "cScaleSummary": "C2 · Egg yolks and mayonnaise contribute about 95 mg of cholesterol per half.",
-  "ldlActiveSummary": "A celebration dish centered on egg yolks and mayonnaise.",
-  "yield": 24,
+  "ldlActiveSummary": "Egg yolks and mayonnaise form the filling.",
+  "yield": 12,
   "yieldUnit": "halves",
-  "tags": [
-    "Mary’s New Year’s Day"
-  ],
+  "tags": [],
   "intro": "Dijon and cider vinegar sharpen the creamy yolks. A star tip gives each half a small rosette with room for chives and smoked paprika.",
   "ingredientGroups": [
     {
@@ -21,7 +19,7 @@
       "items": [
         {
           "id": "eggs",
-          "amount": 12,
+          "amount": 6,
           "unit": "",
           "item": "large eggs",
           "prep": ""
@@ -33,28 +31,28 @@
       "items": [
         {
           "id": "mayo",
-          "amount": 0.3333333333333333,
-          "unit": "cup",
+          "amount": 2.6666666666666665,
+          "unit": "tbsp",
           "item": "mayonnaise",
           "prep": ""
         },
         {
           "id": "dijon",
-          "amount": 2,
+          "amount": 1,
           "unit": "tsp",
           "item": "Dijon mustard",
           "prep": ""
         },
         {
           "id": "vinegar",
-          "amount": 1,
+          "amount": 0.5,
           "unit": "tsp",
           "item": "cider vinegar",
           "prep": ""
         },
         {
           "id": "salt",
-          "amount": 0.25,
+          "amount": 0.125,
           "unit": "tsp",
           "item": "fine salt",
           "prep": ""
@@ -66,14 +64,14 @@
       "items": [
         {
           "id": "chives",
-          "amount": 1,
-          "unit": "tbsp",
+          "amount": 1.5,
+          "unit": "tsp",
           "item": "chives",
           "prep": "finely cut"
         },
         {
           "id": "paprika",
-          "amount": 0.25,
+          "amount": 0.125,
           "unit": "tsp",
           "item": "smoked paprika",
           "prep": ""
@@ -83,7 +81,7 @@
   ],
   "miseEnPlace": [
     "Prepare a steamer and an ice bath.",
-    "Set out a fine sieve, a 16-inch piping bag with a Wilton 1M tip and covered trays."
+    "Set out a fork and a small spoon. For rosettes, use a fine sieve and a piping bag fitted with a star tip."
   ],
   "stepGroups": [
     {
@@ -102,7 +100,7 @@
     {
       "title": "Pipe and garnish",
       "items": [
-        "Fill the bag halfway. Pipe a rosette into each white. Divide {{quantity:chives}} finely cut chives and a light dusting of {{quantity:paprika}} smoked paprika among the eggs. Keep chilled and serve in small batches over ice."
+        "Spoon the filling into the whites or pipe a rosette into each one. Scatter {{quantity:chives}} finely cut chives over the tops and dust lightly with {{quantity:paprika}} smoked paprika. Chill until ready to serve."
       ]
     }
   ]

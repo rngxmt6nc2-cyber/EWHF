@@ -9,11 +9,9 @@
   "ldlActive": false,
   "cScaleSummary": "C1 · Regular-cut bacon contributes a few milligrams of cholesterol per piece.",
   "ldlActiveSummary": "Regular-cut bacon wraps each piece.",
-  "yield": 30,
+  "yield": 12,
   "yieldUnit": "pieces",
-  "tags": [
-    "Mary’s New Year’s Day"
-  ],
+  "tags": [],
   "intro": "The whole water chestnut stays crisp inside a thin strip of salty bacon. Skip the glaze and let the bacon brown all the way around.",
   "ingredientGroups": [
     {
@@ -21,14 +19,14 @@
       "items": [
         {
           "id": "nuts",
-          "amount": 30,
+          "amount": 12,
           "unit": "",
           "item": "whole water chestnuts",
           "prep": "canned in water"
         },
         {
           "id": "bacon",
-          "amount": 10,
+          "amount": 4,
           "unit": "strips",
           "item": "regular-cut Oscar Mayer bacon",
           "prep": ""
@@ -50,7 +48,7 @@
     {
       "title": "Bake and serve",
       "items": [
-        "Heat a conventional oven to 400°F. Bake uncovered for 20 to 30 minutes, rotating halfway and swapping racks if using two trays. Check that the bacon is cooked through and crisp underneath and at the overlap.",
+        "Heat a conventional oven to 400°F. Bake uncovered for 20 to 30 minutes, rotating halfway. Check that the bacon is cooked through and crisp underneath and at the overlap.",
         "For extra color, transfer to a clean broiler-safe tray, remove wooden picks and broil briefly under constant watch. Drain, insert fresh picks and serve promptly."
       ]
     }

@@ -8,20 +8,18 @@
   "cScale": 1,
   "ldlActive": false,
   "cScaleSummary": "C1 · Cherrystone clams contribute the cholesterol, with one clam per shell. The estimate varies with size.",
-  "ldlActiveSummary": "A celebration dish centered on cherrystone clams.",
-  "yield": 24,
+  "ldlActiveSummary": "Cherrystone clams and fresh bread crumbs form the filling.",
+  "yield": 12,
   "yieldUnit": "stuffed half shells",
-  "tags": [
-    "Mary’s New Year’s Day"
-  ],
-  "intro": "Grandpa’s family method, in a working version for Mary’s buffet. Hand-chop the clams so each shell holds distinct pieces of meat under a lightly browned crumb topping.",
+  "tags": [],
+  "intro": "Hand-chopped cherrystones give each shell a tender bite. A little strained clam liquor moistens the fresh bread crumbs so the filling stays loose beneath its golden crust.",
   "ingredientGroups": [
     {
       "title": "Steam and chop",
       "items": [
         {
           "id": "clams",
-          "amount": 24,
+          "amount": 12,
           "unit": "",
           "item": "live cherrystone clams",
           "prep": ""
@@ -33,28 +31,28 @@
       "items": [
         {
           "id": "oil",
-          "amount": 2,
+          "amount": 1,
           "unit": "tbsp",
           "item": "olive oil",
           "prep": ""
         },
         {
           "id": "onion",
-          "amount": 0.5,
+          "amount": 0.25,
           "unit": "cup",
           "item": "yellow onion",
           "prep": "finely diced"
         },
         {
           "id": "pepper",
-          "amount": 0.3333333333333333,
-          "unit": "cup",
+          "amount": 2.6666666666666665,
+          "unit": "tbsp",
           "item": "green bell pepper",
           "prep": "finely diced"
         },
         {
           "id": "garlic",
-          "amount": 3,
+          "amount": 1.5,
           "unit": "cloves",
           "item": "garlic",
           "prep": "minced"
@@ -66,28 +64,28 @@
       "items": [
         {
           "id": "crumbs",
-          "amount": 1,
+          "amount": 0.5,
           "unit": "cup",
           "item": "fresh Italian bread crumbs",
           "prep": ""
         },
         {
           "id": "parsley",
-          "amount": 2,
+          "amount": 1,
           "unit": "tbsp",
           "item": "flat-leaf parsley",
           "prep": "chopped"
         },
         {
           "id": "black",
-          "amount": 0.25,
+          "amount": 0.125,
           "unit": "tsp",
           "item": "black pepper",
           "prep": ""
         },
         {
           "id": "juice",
-          "amount": 0.5,
+          "amount": 0.25,
           "unit": "cup",
           "item": "reserved strained clam liquid",
           "prep": "up to this amount"
@@ -99,8 +97,8 @@
       "items": [
         {
           "id": "finish",
-          "amount": 1,
-          "unit": "tbsp",
+          "amount": 1.5,
+          "unit": "tsp",
           "item": "olive oil",
           "prep": ""
         }
@@ -109,7 +107,7 @@
   ],
   "miseEnPlace": [
     "Allow a few extra live clams for rejects. Set out a steamer, a sieve lined with a damp paper towel and a rimmed baking sheet.",
-    "Have a probe thermometer and separate shellfish serving utensils ready."
+    "Have a probe thermometer ready to check the filling."
   ],
   "stepGroups": [
     {
@@ -134,7 +132,7 @@
     {
       "title": "Bake",
       "items": [
-        "Heat the oven to 400°F. Uncover and drizzle with {{quantity:finish}} olive oil. Rotate trays and swap racks after 10 minutes. Bake until golden and 165°F in several centers, allowing 15 to 25 minutes from cold. Serve hot on a separate platter."
+        "Heat the oven to 400°F. Uncover the shells and drizzle with {{quantity:finish}} olive oil. Bake until golden and the filling reaches 165°F in the center of several shells, about 15 to 25 minutes from cold. Rotate the baking sheet after 10 minutes. Serve hot."
       ]
     }
   ]

@@ -9,19 +9,17 @@
   "ldlActive": false,
   "cScaleSummary": "C0 · Plain collards, olive oil, shallot, spices and vinegar contain no cholesterol.",
   "ldlActiveSummary": "A vegetable side with olive oil, without a substantial serving of beans or whole grains.",
-  "yield": 10,
+  "yield": 4,
   "yieldUnit": "side servings",
-  "tags": [
-    "Mary’s New Year’s Day"
-  ],
-  "intro": "A trace of allspice warms the shallot. Taste the greens with a forkful of pork and onion gravy before deciding how much cider vinegar to add.",
+  "tags": [],
+  "intro": "Softened shallot and a pinch of allspice give canned collards a warm, savory flavor. Add cider vinegar off the heat a little at a time so the greens keep their sweetness.",
   "ingredientGroups": [
     {
       "title": "Drain the greens",
       "items": [
         {
           "id": "greens",
-          "amount": 5,
+          "amount": 2,
           "unit": "cans",
           "item": "plain collard greens",
           "prep": "14 to 15 oz each"
@@ -33,28 +31,28 @@
       "items": [
         {
           "id": "oil",
-          "amount": 5,
+          "amount": 2,
           "unit": "tsp",
           "item": "extra-virgin olive oil",
           "prep": ""
         },
         {
           "id": "shallot",
-          "amount": 5,
+          "amount": 2,
           "unit": "tbsp",
           "item": "shallot",
           "prep": "finely diced"
         },
         {
           "id": "flakes",
-          "amount": 5,
+          "amount": 2,
           "unit": "pinches",
           "item": "red pepper flakes",
           "prep": "small, to taste"
         },
         {
           "id": "spice",
-          "amount": 0.15625,
+          "amount": 0.0625,
           "unit": "tsp",
           "item": "ground allspice",
           "prep": ""
@@ -66,14 +64,14 @@
       "items": [
         {
           "id": "water",
-          "amount": 5,
+          "amount": 2,
           "unit": "tbsp",
           "item": "water",
           "prep": ""
         },
         {
           "id": "vinegar",
-          "amount": 5,
+          "amount": 2,
           "unit": "tsp",
           "item": "apple cider vinegar",
           "prep": "up to this amount"
@@ -83,7 +81,7 @@
   ],
   "miseEnPlace": [
     "Set a sieve over a bowl and choose a wide pan with a lid.",
-    "For each five-can batch, measure the allspice as ⅛ teaspoon plus 1/32 teaspoon."
+    "Dice the shallot finely. A small pinch of ground allspice goes a long way."
   ],
   "stepGroups": [
     {
