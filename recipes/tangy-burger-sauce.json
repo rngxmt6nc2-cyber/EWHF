@@ -7,12 +7,12 @@
   "displayCategory": "Condiments & Toppings",
   "cScale": 1,
   "ldlActive": false,
-  "cScaleSummary": "C1 because the 1/2 cup of regular egg-based mayonnaise is the cholesterol contributor. Using approximately 5 mg cholesterol per tablespoon of mayonnaise, the 8 tablespoons contribute about 40 mg to the batch, or about 7 mg per serving when divided into 6 condiment servings. The remaining ingredients contribute no cholesterol. The estimate varies with the mayonnaise brand but falls within EWHF's C1 range of 1 to 25 mg per serving.",
+  "cScaleSummary": "C1 because the 1/2 cup of regular egg-based mayonnaise is the cholesterol contributor. Using approximately 5 mg cholesterol per tablespoon of mayonnaise, the 8 tablespoons contribute about 40 mg to the batch, or about 7 mg per serving when divided into 6 condiment servings. The remaining ingredients contribute no cholesterol. The estimate varies with the mayonnaise brand but falls within the C1 range of 1 to 25 mg per serving.",
   "ldlActiveSummary": "LDL-Active is false because this is a mayonnaise-based condiment with little fiber and no meaningful serving of legumes, whole grains, nuts, or seeds. Its small serving keeps dietary cholesterol low, but the sauce is not built around core LDL-supportive ingredients.",
   "yield": 6,
   "yieldUnit": "servings",
   "tags": [],
-  "intro": "A creamy burger sauce with the sharp dill-pickle tang of classic special sauce. Yellow mustard, pickle brine, and white vinegar bring the tang, while finely minced onion, paprika, and garlic round out the flavor. Chilling lets the dried spices hydrate and the onion mellow into the sauce. Makes 6 condiment servings of about 2 tablespoons each. No refined sugar is added beyond what is already present in the commercial condiments.",
+  "intro": "A creamy burger sauce with the sharp dill-pickle tang of classic special sauce. Yellow mustard, pickle brine, and white vinegar bring the tang, while finely minced onion, paprika, and garlic round out the flavor. Chilling lets the dried spices hydrate and the onion mellow into the sauce. No refined sugar is added beyond what is already present in the commercial condiments.",
   "ingredientGroups": [
     {
       "title": "Sauce Base",

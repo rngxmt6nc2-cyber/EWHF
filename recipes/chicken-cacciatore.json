@@ -8,7 +8,7 @@
   "cScale": 4,
   "ldlActive": false,
   "cScaleSummary": "C4 because the recipe contains boneless skinless chicken thighs as the primary protein. Chicken thighs contribute more cholesterol than lean chicken breast, but the dish avoids butter, cream, cheese, egg yolks, sausage, bacon, and other concentrated cholesterol sources.",
-  "ldlActiveSummary": "LDL Active is false because this recipe is built around chicken thighs as the primary protein. The recipe remains EWHF-appropriate because it is vegetable-forward, tomato-based, and uses olive oil instead of butter, cream, or cheese.",
+  "ldlActiveSummary": "LDL Active is false because this recipe is built around chicken thighs as the primary protein. The dish is vegetable-forward, tomato-based, and uses olive oil instead of butter, cream, or cheese.",
   "yield": 4,
   "yieldUnit": "servings",
   "tags": [],

@@ -8,7 +8,7 @@
   "cScale": 0,
   "ldlActive": false,
   "cScaleSummary": "C0 because the recipe contains no cholesterol-contributing animal-derived ingredients. The flour, yeast, date syrup, olive oil, vanilla, salt, cinnamon, and date sugar contribute 0 mg cholesterol.",
-  "ldlActiveSummary": "Not LDL-Active because this is a refined-flour breakfast sweet, even though it is baked and cholesterol-free. It fits EWHF as an occasional fun breakfast recipe, not as an actively LDL-lowering dish.",
+  "ldlActiveSummary": "Not LDL-Active because this is a refined-flour breakfast sweet, even though it is baked and cholesterol-free.",
   "yield": 12,
   "yieldUnit": "beignets",
   "tags": [],

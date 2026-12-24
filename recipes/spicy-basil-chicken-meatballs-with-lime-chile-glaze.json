@@ -8,7 +8,7 @@
   "cScale": 2,
   "ldlActive": false,
   "cScaleSummary": "C2 because the recipe’s cholesterol comes primarily from lean ground chicken. The egg white, vegetables, herbs, seasonings, rice, and cooking spray contribute little or no cholesterol, and the recipe avoids butter, cream, cheese, egg yolks, and animal fat.",
-  "ldlActiveSummary": "LDL-Active is false because the recipe is centered on chicken rather than a fiber-forward structure built around legumes, whole grains, nuts, seeds, or vegetables. It remains EWHF-appropriate because it uses lean chicken, minimal added fat, and no butter, cream, cheese, or egg yolk.",
+  "ldlActiveSummary": "LDL-Active is false because the recipe is centered on chicken rather than a fiber-forward structure built around legumes, whole grains, nuts, seeds, or vegetables. It uses lean chicken, minimal added fat, and no butter, cream, cheese, or egg yolk.",
   "yield": 4,
   "yieldUnit": "servings",
   "tags": [],

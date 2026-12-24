@@ -8,7 +8,7 @@
   "cScale": 2,
   "ldlActive": false,
   "cScaleSummary": "C2: one serving is one three-bite appetizer, not a full starter or meal. The batch uses 1 pound (approximately 454 grams) of raw ground chicken. Using the USDA generic raw ground-chicken reference of 86 mg cholesterol per 100 grams gives approximately 390 mg for the batch, or 33 mg per appetizer across 12 equal portions, within C2 (26 to 75 mg). This is an estimate; the purchased chicken's label and composition may differ. Fish sauce contributes at most a small additional amount at this quantity; the rice, rice paper, oil, vegetables, herbs, chilies, and lime contribute no cholesterol. Frying-oil supply is not treated as fully consumed. Larger portions require proportionately more cholesterol; three appetizers provide approximately 98 mg, in C3.",
-  "ldlActiveSummary": "LDL-Active is false because this small appetizer is built around chicken and refined rice rather than a fiber-forward base of legumes or whole grains. Lean chicken, herbs, lime, and an unsaturated frying oil fit EWHF's approach, but a low per-piece cholesterol number and a small portion do not make the recipe actively LDL-lowering.",
+  "ldlActiveSummary": "LDL-Active is false because this small appetizer is built around chicken and refined rice rather than a fiber-forward base of legumes or whole grains. The recipe uses lean chicken, herbs, lime and unsaturated frying oil. A low per-piece cholesterol number and a small portion do not make the recipe actively LDL-lowering.",
   "yield": 12,
   "yieldUnit": "three-bite appetizers",
   "tags": [],

@@ -8,11 +8,11 @@
   "cScale": 2,
   "ldlActive": false,
   "cScaleSummary": "C2: one serving is one whole wrap. The batch uses 4 ounces of cold-smoked salmon and 1/4 cup of nonfat Greek yogurt; using a salmon label with 30 mg cholesterol per 2 ounces and a yogurt label with 10 mg per 3/4 cup gives approximately 32 mg per wrap, within C2 (26 to 75 mg). Salmon and yogurt are the cholesterol contributors; the specified plant-based wraps, vegetables, herbs, capers, mustard, lemon, and olive oil add none. This is a label-based estimate; the purchased products can change the total and rating.",
-  "ldlActiveSummary": "LDL-Active is false because this wrap is built around smoked salmon and a refined-flour wrap rather than a substantial source of legumes or soluble fiber. Nonfat yogurt, vegetables, herbs, and a modest amount of olive oil fit EWHF's approach, but they do not establish an actively LDL-lowering recipe.",
+  "ldlActiveSummary": "LDL-Active is false because this wrap is built around smoked salmon and a refined-flour wrap rather than a substantial source of legumes or soluble fiber. Nonfat yogurt, vegetables, herbs, and a modest amount of olive oil provide little soluble fiber in these portions.",
   "yield": 2,
   "yieldUnit": "wraps",
   "tags": [],
-  "intro": "Silky smoked salmon, crisp cucumber, ripe tomato, and a little red onion fill a soft tomato wrap with thick lemon-dill yogurt and a hand-chopped caper-parsley pesto. Lemon zest brings brightness without flooding the filling, and carefully dried vegetables help the wrap hold together. Allow about 20 minutes; one whole wrap is a serving.",
+  "intro": "Silky smoked salmon, crisp cucumber, ripe tomato, and a little red onion fill a soft tomato wrap with thick lemon-dill yogurt and a hand-chopped caper-parsley pesto. Lemon zest brings brightness without flooding the filling, and carefully dried vegetables help the wrap hold together. Allow about 20 minutes.",
   "ingredientGroups": [
     {
       "title": "Lemon-Dill Spread",

@@ -8,7 +8,7 @@
   "cScale": 3,
   "ldlActive": false,
   "cScaleSummary": "C3 because 1 pound of boneless skinless chicken thighs divided across 4 servings is estimated to place each serving in the 76 to 150 mg cholesterol range. The coconut milk, coconut cream, noodles, vegetables, aromatics, and seasonings contribute 0 mg cholesterol.",
-  "ldlActiveSummary": "LDL-Active is false because the recipe is centered on chicken and a coconut-rich sauce rather than a fiber-forward structure built around legumes, whole grains, nuts, seeds, or vegetables. Full-fat coconut milk and coconut cream also add substantial saturated fat, so this is best treated as an occasional EWHF dish.",
+  "ldlActiveSummary": "LDL-Active is false because the recipe is centered on chicken and a coconut-rich sauce rather than a fiber-forward structure built around legumes, whole grains, nuts, seeds, or vegetables. Full-fat coconut milk and coconut cream also add substantial saturated fat, so this is best treated as an occasional dish.",
   "yield": 4,
   "yieldUnit": "servings",
   "tags": [],
@@ -204,7 +204,7 @@
         "Simmer gently for 4 to 5 minutes, until the chicken is cooked through and the sauce has thickened slightly. Do not boil aggressively; that can tighten the chicken and split the coconut sauce.",
         "Add the drained {{ingredient:rice-vermicelli}} and toss gently for 1 to 2 minutes, until the noodles are hot and have absorbed some curry sauce. The finished dish should remain decidedly saucy.",
         "Remove the pan from the heat. Fold in {{ingredient:lime-juice}}, {{ingredient:sesame-oil}}, and half of the scallion greens.",
-        "Divide among four bowls and finish with the remaining scallion greens. Serve immediately; the noodles will continue absorbing sauce as they sit."
+        "Divide among serving bowls and finish with the remaining scallion greens. Serve immediately; the noodles will continue absorbing sauce as they sit."
       ]
     }
   ]

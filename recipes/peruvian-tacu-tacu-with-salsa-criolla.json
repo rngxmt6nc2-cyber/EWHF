@@ -261,19 +261,19 @@
     {
       "title": "Shape the Cakes",
       "items": [
-        "Divide the mixture into 4 portions.",
+        "Divide the mixture into equal portions, one per serving.",
         "Press each portion into an oval or thick patty, about 3/4 inch thick."
       ]
     },
     {
       "title": "Cook the Tacu Tacu",
       "items": [
-        "Heat half of the olive oil ({{quantity:olive-oil-cakes}}) in a large skillet over medium-high heat.",
-        "Add 2 cakes.",
+        "Heat a portion of the {{quantity:olive-oil-cakes}} olive oil in a large skillet over medium-high heat, reserving enough for any remaining batches.",
+        "Add up to two cakes at a time without crowding.",
         "Cook for 4 to 5 minutes, until deeply browned and crisp on the first side.",
         "Turn carefully.",
         "Cook for 4 to 5 minutes on the second side.",
-        "Transfer to a rack.",
+        "Repeat with the remaining cakes, adding the reserved oil as needed.",
         "Repeat with the remaining cakes."
       ]
     },
