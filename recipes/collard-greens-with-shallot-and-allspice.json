@@ -1,0 +1,109 @@
+{
+  "id": "collard-greens-with-shallot-and-allspice",
+  "title": "Collard Greens with Shallot and Allspice",
+  "section": "",
+  "sortOrder": 0,
+  "category": "Vegetables & Sides",
+  "displayCategory": "Vegetables & Sides",
+  "cScale": 0,
+  "ldlActive": false,
+  "cScaleSummary": "C0 · Plain collards, olive oil, shallot, spices and vinegar contain no cholesterol.",
+  "ldlActiveSummary": "A vegetable side with olive oil, without a substantial serving of beans or whole grains.",
+  "yield": 10,
+  "yieldUnit": "side servings",
+  "tags": [
+    "Mary’s New Year’s Day"
+  ],
+  "intro": "A trace of allspice warms the shallot. Taste the greens with a forkful of pork and onion gravy before deciding how much cider vinegar to add.",
+  "ingredientGroups": [
+    {
+      "title": "Drain the greens",
+      "items": [
+        {
+          "id": "greens",
+          "amount": 5,
+          "unit": "cans",
+          "item": "plain collard greens",
+          "prep": "14 to 15 oz each"
+        }
+      ]
+    },
+    {
+      "title": "Soften the shallot",
+      "items": [
+        {
+          "id": "oil",
+          "amount": 5,
+          "unit": "tsp",
+          "item": "extra-virgin olive oil",
+          "prep": ""
+        },
+        {
+          "id": "shallot",
+          "amount": 5,
+          "unit": "tbsp",
+          "item": "shallot",
+          "prep": "finely diced"
+        },
+        {
+          "id": "flakes",
+          "amount": 5,
+          "unit": "pinches",
+          "item": "red pepper flakes",
+          "prep": "small, to taste"
+        },
+        {
+          "id": "spice",
+          "amount": 0.15625,
+          "unit": "tsp",
+          "item": "ground allspice",
+          "prep": ""
+        }
+      ]
+    },
+    {
+      "title": "Warm and season",
+      "items": [
+        {
+          "id": "water",
+          "amount": 5,
+          "unit": "tbsp",
+          "item": "water",
+          "prep": ""
+        },
+        {
+          "id": "vinegar",
+          "amount": 5,
+          "unit": "tsp",
+          "item": "apple cider vinegar",
+          "prep": "up to this amount"
+        }
+      ]
+    }
+  ],
+  "miseEnPlace": [
+    "Set a sieve over a bowl and choose a wide pan with a lid.",
+    "For each five-can batch, measure the allspice as ⅛ teaspoon plus 1/32 teaspoon."
+  ],
+  "stepGroups": [
+    {
+      "title": "Drain the greens",
+      "items": [
+        "Drain {{quantity:greens}} plain collard greens without pressing. Taste for salt and heat."
+      ]
+    },
+    {
+      "title": "Soften the shallot",
+      "items": [
+        "Warm {{quantity:oil}} olive oil over medium-low heat. Soften {{quantity:shallot}} diced shallot for 3 to 4 minutes without browning. Stir in {{quantity:spice}} ground allspice and {{quantity:flakes}} pepper flakes for 15 to 20 seconds. If the greens already taste spicy, reserve the flakes for the finish."
+      ]
+    },
+    {
+      "title": "Warm and season",
+      "items": [
+        "Add {{quantity:water}} water and scrape up the shallots. Fold in the greens. Cover and heat through, turning gently. Uncover and evaporate excess water.",
+        "Measure {{quantity:vinegar}} cider vinegar. Off heat, fold in half, then add more a little at a time until bright. Taste for salt and serve with a slotted spoon."
+      ]
+    }
+  ]
+}

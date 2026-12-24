@@ -1,0 +1,109 @@
+{
+  "id": "deviled-eggs",
+  "title": "Deviled Eggs",
+  "section": "",
+  "sortOrder": 0,
+  "category": "Small Plates",
+  "displayCategory": "Small Plates",
+  "cScale": 2,
+  "ldlActive": false,
+  "cScaleSummary": "C2 · Egg yolks and mayonnaise contribute about 95 mg of cholesterol per half.",
+  "ldlActiveSummary": "A celebration dish centered on egg yolks and mayonnaise.",
+  "yield": 24,
+  "yieldUnit": "halves",
+  "tags": [
+    "Mary’s New Year’s Day"
+  ],
+  "intro": "Dijon and cider vinegar sharpen the creamy yolks. A star tip gives each half a small rosette with room for chives and smoked paprika.",
+  "ingredientGroups": [
+    {
+      "title": "Steam and chill",
+      "items": [
+        {
+          "id": "eggs",
+          "amount": 12,
+          "unit": "",
+          "item": "large eggs",
+          "prep": ""
+        }
+      ]
+    },
+    {
+      "title": "Make the filling",
+      "items": [
+        {
+          "id": "mayo",
+          "amount": 0.3333333333333333,
+          "unit": "cup",
+          "item": "mayonnaise",
+          "prep": ""
+        },
+        {
+          "id": "dijon",
+          "amount": 2,
+          "unit": "tsp",
+          "item": "Dijon mustard",
+          "prep": ""
+        },
+        {
+          "id": "vinegar",
+          "amount": 1,
+          "unit": "tsp",
+          "item": "cider vinegar",
+          "prep": ""
+        },
+        {
+          "id": "salt",
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "fine salt",
+          "prep": ""
+        }
+      ]
+    },
+    {
+      "title": "Pipe and garnish",
+      "items": [
+        {
+          "id": "chives",
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "chives",
+          "prep": "finely cut"
+        },
+        {
+          "id": "paprika",
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "smoked paprika",
+          "prep": ""
+        }
+      ]
+    }
+  ],
+  "miseEnPlace": [
+    "Prepare a steamer and an ice bath.",
+    "Set out a fine sieve, a 16-inch piping bag with a Wilton 1M tip and covered trays."
+  ],
+  "stepGroups": [
+    {
+      "title": "Steam and chill",
+      "items": [
+        "Bring an inch of water to a simmer below the basket. Steam {{quantity:eggs}} large eggs in one layer, covered, for 12 to 14 minutes until firm throughout. Chill completely in ice water.",
+        "Peel, dry and halve lengthwise. Lift the yolks into a bowl. Cover and chill the whites cut side up."
+      ]
+    },
+    {
+      "title": "Make the filling",
+      "items": [
+        "Mash the yolks smooth. Mix in {{quantity:mayo}} mayonnaise, {{quantity:dijon}} Dijon mustard, {{quantity:vinegar}} cider vinegar and {{quantity:salt}} fine salt. Press through the sieve if needed. Cover and refrigerate separately from the whites up to overnight."
+      ]
+    },
+    {
+      "title": "Pipe and garnish",
+      "items": [
+        "Fill the bag halfway. Pipe a rosette into each white. Divide {{quantity:chives}} finely cut chives and a light dusting of {{quantity:paprika}} smoked paprika among the eggs. Keep chilled and serve in small batches over ice."
+      ]
+    }
+  ]
+}

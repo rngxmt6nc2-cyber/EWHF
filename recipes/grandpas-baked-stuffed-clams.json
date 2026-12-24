@@ -1,0 +1,141 @@
+{
+  "id": "grandpas-baked-stuffed-clams",
+  "title": "Grandpa’s Baked Stuffed Clams",
+  "section": "",
+  "sortOrder": 0,
+  "category": "Small Plates",
+  "displayCategory": "Small Plates",
+  "cScale": 1,
+  "ldlActive": false,
+  "cScaleSummary": "C1 · Cherrystone clams contribute the cholesterol, with one clam per shell. The estimate varies with size.",
+  "ldlActiveSummary": "A celebration dish centered on cherrystone clams.",
+  "yield": 24,
+  "yieldUnit": "stuffed half shells",
+  "tags": [
+    "Mary’s New Year’s Day"
+  ],
+  "intro": "Grandpa’s family method, in a working version for Mary’s buffet. Hand-chop the clams so each shell holds distinct pieces of meat under a lightly browned crumb topping.",
+  "ingredientGroups": [
+    {
+      "title": "Steam and chop",
+      "items": [
+        {
+          "id": "clams",
+          "amount": 24,
+          "unit": "",
+          "item": "live cherrystone clams",
+          "prep": ""
+        }
+      ]
+    },
+    {
+      "title": "Soften the vegetables",
+      "items": [
+        {
+          "id": "oil",
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "olive oil",
+          "prep": ""
+        },
+        {
+          "id": "onion",
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "yellow onion",
+          "prep": "finely diced"
+        },
+        {
+          "id": "pepper",
+          "amount": 0.3333333333333333,
+          "unit": "cup",
+          "item": "green bell pepper",
+          "prep": "finely diced"
+        },
+        {
+          "id": "garlic",
+          "amount": 3,
+          "unit": "cloves",
+          "item": "garlic",
+          "prep": "minced"
+        }
+      ]
+    },
+    {
+      "title": "Fill the shells",
+      "items": [
+        {
+          "id": "crumbs",
+          "amount": 1,
+          "unit": "cup",
+          "item": "fresh Italian bread crumbs",
+          "prep": ""
+        },
+        {
+          "id": "parsley",
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "flat-leaf parsley",
+          "prep": "chopped"
+        },
+        {
+          "id": "black",
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "black pepper",
+          "prep": ""
+        },
+        {
+          "id": "juice",
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "reserved strained clam liquid",
+          "prep": "up to this amount"
+        }
+      ]
+    },
+    {
+      "title": "Bake",
+      "items": [
+        {
+          "id": "finish",
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "olive oil",
+          "prep": ""
+        }
+      ]
+    }
+  ],
+  "miseEnPlace": [
+    "Allow a few extra live clams for rejects. Set out a steamer, a sieve lined with a damp paper towel and a rimmed baking sheet.",
+    "Have a probe thermometer and separate shellfish serving utensils ready."
+  ],
+  "stepGroups": [
+    {
+      "title": "Steam and chop",
+      "items": [
+        "Scrub {{quantity:clams}} live cherrystones. Discard cracked shells and open ones that stay open when tapped. Bring about a cup of water to a rolling boil below the basket. Steam in a single layer, covered, for 4 to 9 minutes. Discard unopened clams. Replenish water between batches.",
+        "Remove the meat and strain the juices through the lined sieve. Chop the meat by hand. Chill meat and juices separately in shallow containers. Scrub and rinse one intact half shell per clam and arrange on the tray."
+      ]
+    },
+    {
+      "title": "Soften the vegetables",
+      "items": [
+        "Warm {{quantity:oil}} olive oil over medium-low heat. Soften {{quantity:onion}} diced onion and {{quantity:pepper}} diced green bell pepper for 6 to 8 minutes. Stir in {{quantity:garlic}} minced garlic for 30 seconds. Spread in a shallow dish and chill."
+      ]
+    },
+    {
+      "title": "Fill the shells",
+      "items": [
+        "Combine vegetables, {{quantity:crumbs}} fresh bread crumbs, {{quantity:parsley}} chopped parsley and {{quantity:black}} black pepper. Fold in the clams. Add up to {{quantity:juice}} clam liquid a tablespoon at a time until the mixture just holds together. Spoon loosely into shells. Cover and refrigerate until baking."
+      ]
+    },
+    {
+      "title": "Bake",
+      "items": [
+        "Heat the oven to 400°F. Uncover and drizzle with {{quantity:finish}} olive oil. Rotate trays and swap racks after 10 minutes. Bake until golden and 165°F in several centers, allowing 15 to 25 minutes from cold. Serve hot on a separate platter."
+      ]
+    }
+  ]
+}

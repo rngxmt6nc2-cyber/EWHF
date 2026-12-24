@@ -1,0 +1,221 @@
+{
+  "id": "italian-charcuterie-board",
+  "title": "Italian Charcuterie Board",
+  "section": "",
+  "sortOrder": 0,
+  "category": "Small Plates",
+  "displayCategory": "Small Plates",
+  "cScale": 2,
+  "ldlActive": false,
+  "cScaleSummary": "C2 · Cured meats and cheeses contribute the cholesterol. Portions vary with each guest’s selections.",
+  "ldlActiveSummary": "A celebration dish centered on cured meats and cheeses.",
+  "yield": 40,
+  "yieldUnit": "tasting portions",
+  "tags": [
+    "Mary’s New Year’s Day"
+  ],
+  "intro": "Serve in two rounds. Try a dried fig with Gorgonzola dolce, a loose fold of prosciutto and a drizzle of wildflower honey.",
+  "ingredientGroups": [
+    {
+      "title": "Set out the bowls",
+      "items": [
+        {
+          "id": "item00",
+          "amount": 8,
+          "unit": "oz",
+          "item": "wildflower honey",
+          "prep": ""
+        },
+        {
+          "id": "item01",
+          "amount": 6,
+          "unit": "oz",
+          "item": "fig preserves",
+          "prep": ""
+        },
+        {
+          "id": "item02",
+          "amount": 12,
+          "unit": "oz",
+          "item": "Castelvetrano olives",
+          "prep": ""
+        },
+        {
+          "id": "item03",
+          "amount": 12,
+          "unit": "oz",
+          "item": "marinated artichoke hearts",
+          "prep": ""
+        },
+        {
+          "id": "item04",
+          "amount": 12,
+          "unit": "oz",
+          "item": "roasted red peppers",
+          "prep": ""
+        }
+      ]
+    },
+    {
+      "title": "Cut the cheeses",
+      "items": [
+        {
+          "id": "item10",
+          "amount": 12,
+          "unit": "oz",
+          "item": "aged sharp provolone",
+          "prep": ""
+        },
+        {
+          "id": "item11",
+          "amount": 12,
+          "unit": "oz",
+          "item": "triple-cream Brie",
+          "prep": ""
+        },
+        {
+          "id": "item12",
+          "amount": 8,
+          "unit": "oz",
+          "item": "Gorgonzola dolce",
+          "prep": ""
+        },
+        {
+          "id": "item13",
+          "amount": 8,
+          "unit": "oz",
+          "item": "Manchego",
+          "prep": ""
+        }
+      ]
+    },
+    {
+      "title": "Fold the meats",
+      "items": [
+        {
+          "id": "item20",
+          "amount": 12,
+          "unit": "oz",
+          "item": "Prosciutto di Parma",
+          "prep": ""
+        },
+        {
+          "id": "item21",
+          "amount": 12,
+          "unit": "oz",
+          "item": "Genoa salami",
+          "prep": ""
+        },
+        {
+          "id": "item22",
+          "amount": 8,
+          "unit": "oz",
+          "item": "hot soppressata",
+          "prep": ""
+        }
+      ]
+    },
+    {
+      "title": "Add the fruit and almonds",
+      "items": [
+        {
+          "id": "item30",
+          "amount": 12,
+          "unit": "oz",
+          "item": "dried Turkish figs",
+          "prep": ""
+        },
+        {
+          "id": "item31",
+          "amount": 32,
+          "unit": "oz",
+          "item": "red seedless grapes",
+          "prep": ""
+        },
+        {
+          "id": "item32",
+          "amount": 4,
+          "unit": "",
+          "item": "Bosc pears",
+          "prep": ""
+        },
+        {
+          "id": "item33",
+          "amount": 8,
+          "unit": "oz",
+          "item": "dried apricots",
+          "prep": ""
+        },
+        {
+          "id": "item34",
+          "amount": 8,
+          "unit": "oz",
+          "item": "Marcona almonds",
+          "prep": ""
+        }
+      ]
+    },
+    {
+      "title": "Finish with bread and crackers",
+      "items": [
+        {
+          "id": "item40",
+          "amount": 8,
+          "unit": "oz",
+          "item": "grissini",
+          "prep": ""
+        },
+        {
+          "id": "item41",
+          "amount": 12,
+          "unit": "oz",
+          "item": "water crackers",
+          "prep": ""
+        },
+        {
+          "id": "item42",
+          "amount": 2,
+          "unit": "",
+          "item": "baguettes",
+          "prep": ""
+        }
+      ]
+    }
+  ],
+  "miseEnPlace": [
+    "Set out two platters, small bowls, cheese spreaders, a honey dipper and bread baskets.",
+    "Split the ingredients evenly between rounds. Keep the reserve tray covered at 40°F or colder."
+  ],
+  "stepGroups": [
+    {
+      "title": "Set out the bowls",
+      "items": [
+        "Divide {{quantity:item00}} wildflower honey, {{quantity:item01}} fig preserves, {{quantity:item02}} Castelvetrano olives, {{quantity:item03}} marinated artichoke hearts, and {{quantity:item04}} roasted red peppers between rounds. Give the honey its own dipper and the preserves a separate spoon. Drain the vegetables well and cut the peppers into strips. Chill half for the second board."
+      ]
+    },
+    {
+      "title": "Cut the cheeses",
+      "items": [
+        "Divide {{quantity:item10}} aged sharp provolone, {{quantity:item11}} triple-cream Brie, {{quantity:item12}} Gorgonzola dolce, and {{quantity:item13}} Manchego between rounds. Cut provolone into batons and Manchego into thin triangles. Leave the soft cheeses in wedges with separate spreaders. Divide between the two trays."
+      ]
+    },
+    {
+      "title": "Fold the meats",
+      "items": [
+        "Divide {{quantity:item20}} Prosciutto di Parma, {{quantity:item21}} Genoa salami, and {{quantity:item22}} hot soppressata between rounds. Fold the prosciutto loosely. Shingle the salami and soppressata in separate rows so guests can lift one slice at a time. Cover and chill the reserve tray."
+      ]
+    },
+    {
+      "title": "Add the fruit and almonds",
+      "items": [
+        "Divide {{quantity:item30}} dried Turkish figs, {{quantity:item31}} red seedless grapes, {{quantity:item32}} Bosc pears, {{quantity:item33}} dried apricots, and {{quantity:item34}} Marcona almonds between rounds. Stem and halve the figs. Snip the grapes into small clusters. Slice half the pears just before each round. Group fruit beside the cheeses. Serve almonds separately with a spoon."
+      ]
+    },
+    {
+      "title": "Finish with bread and crackers",
+      "items": [
+        "Divide {{quantity:item40}} grissini, {{quantity:item41}} water crackers, and {{quantity:item42}} baguettes between rounds. Thinly slice the baguettes. Basket the bread and grissini and keep crackers away from marinated vegetables. Replace the first board with the fresh chilled tray as needed."
+      ]
+    }
+  ]
+}

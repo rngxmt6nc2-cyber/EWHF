@@ -1,0 +1,58 @@
+{
+  "id": "bacon-wrapped-water-chestnuts",
+  "title": "Bacon-Wrapped Water Chestnuts",
+  "section": "",
+  "sortOrder": 0,
+  "category": "Small Plates",
+  "displayCategory": "Small Plates",
+  "cScale": 1,
+  "ldlActive": false,
+  "cScaleSummary": "C1 · Regular-cut bacon contributes a few milligrams of cholesterol per piece.",
+  "ldlActiveSummary": "Regular-cut bacon wraps each piece.",
+  "yield": 30,
+  "yieldUnit": "pieces",
+  "tags": [
+    "Mary’s New Year’s Day"
+  ],
+  "intro": "The whole water chestnut stays crisp inside a thin strip of salty bacon. Skip the glaze and let the bacon brown all the way around.",
+  "ingredientGroups": [
+    {
+      "title": "Drain and wrap",
+      "items": [
+        {
+          "id": "nuts",
+          "amount": 30,
+          "unit": "",
+          "item": "whole water chestnuts",
+          "prep": "canned in water"
+        },
+        {
+          "id": "bacon",
+          "amount": 10,
+          "unit": "strips",
+          "item": "regular-cut Oscar Mayer bacon",
+          "prep": ""
+        }
+      ]
+    }
+  ],
+  "miseEnPlace": [
+    "Set out a rimmed metal tray, one wooden pick per piece and clean serving tongs."
+  ],
+  "stepGroups": [
+    {
+      "title": "Drain and wrap",
+      "items": [
+        "Drain {{quantity:nuts}} whole water chestnuts, choose evenly sized pieces and pat thoroughly dry. Cut {{quantity:bacon}} regular-cut bacon crosswise into thirds.",
+        "Wrap each chestnut snugly, secure the overlap with a pick and space seam down on the tray. If preparing a day ahead, cover and refrigerate below ready-to-eat food."
+      ]
+    },
+    {
+      "title": "Bake and serve",
+      "items": [
+        "Heat a conventional oven to 400°F. Bake uncovered for 20 to 30 minutes, rotating halfway and swapping racks if using two trays. Check that the bacon is cooked through and crisp underneath and at the overlap.",
+        "For extra color, transfer to a clean broiler-safe tray, remove wooden picks and broil briefly under constant watch. Drain, insert fresh picks and serve promptly."
+      ]
+    }
+  ]
+}
