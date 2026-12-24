@@ -280,16 +280,17 @@
   ],
   "stepGroups": [
     {
-      "title": "Mix the dough",
+      "title": "Mix and knead the dough in a stand mixer",
       "items": [
-        "Whisk {{quantity:flour}} bread flour, {{quantity:yeast}} instant yeast and {{quantity:malt}} diastatic barley malt powder in the mixer bowl. Mix in {{quantity:water}} water until no dry flour remains. Cover and rest for 20 minutes.",
-        "Add {{quantity:salt}} fine sea salt and gradually work in {{quantity:oil}} olive oil. Knead with the dough hook on medium-low for 7–9 minutes, until a small piece stretches into a thin translucent sheet. Aim for a dough temperature of 75–77°F."
+        "In the bowl of a stand mixer, whisk together {{quantity:flour}} bread flour, {{quantity:yeast}} instant yeast and {{quantity:malt}} diastatic barley malt powder. Fit the mixer with the dough hook. Add {{quantity:water}} room-temperature water and mix on low until no dry flour remains. Stop the mixer, cover the bowl and let the dough rest for 20 minutes.",
+        "Sprinkle {{quantity:salt}} fine sea salt over the dough. With the mixer running on low, gradually drizzle in {{quantity:oil}} extra-virgin olive oil. Mix until the oil is absorbed.",
+        "Knead on medium-low for 7–9 minutes, or at the speed recommended for bread dough by the mixer manufacturer. Stop the mixer and check for a smooth, elastic dough. For the windowpane test, gently stretch a small piece between your fingers. It should form a thin, translucent sheet without tearing. Aim for a finished dough temperature of 75–77°F."
       ]
     },
     {
       "title": "Let the dough rise",
       "items": [
-        "Place the dough in a covered container and mark its starting height. After 1 hour, stretch one edge up and fold it across the center. Rotate a quarter turn and repeat until all four sides have been folded. Cover and repeat the set of folds 1 hour later.",
+        "Transfer the dough to a lightly oiled container, mark its starting height and cover. After 1 hour, stretch one edge up and fold it across the center. Rotate a quarter turn and repeat until all four sides have been folded. Cover and repeat the set of folds 1 hour later.",
         "At about 75°F, allow roughly 6–7 hours total for the first rise, including the folds. Start checking after 4 hours. The dough is ready when its volume has increased by 75–100%. If it’s ready early, refrigerate it covered and bring it out about 45 minutes before shaping."
       ]
     },
