@@ -5,50 +5,50 @@
   "sortOrder": 0,
   "category": "Vegetables & Sides",
   "displayCategory": "Vegetables & Sides",
-  "cScale": 5,
+  "cScale": 3,
   "ldlActive": false,
-  "cScaleSummary": "C5 for the entire batch based on the pint of heavy cream alone. The recipe does not specify a serving count, so this rating applies to the whole dish.",
-  "ldlActiveSummary": "The heavy cream, butter and Gruyère contribute saturated fat.",
-  "yield": 1,
-  "yieldUnit": "batch",
+  "cScaleSummary": "C3 · About 100 mg of cholesterol per side serving, counting the full pint of heavy cream, the Gruyère and the butter across six portions. The actual amount depends on how much cream the dish takes.",
+  "ldlActiveSummary": "The heavy cream, Gruyère and butter make this gratin high in saturated fat.",
+  "yield": 6,
+  "yieldUnit": "servings",
   "tags": [
     "Dauphinois Gratin",
     "potatoes",
     "French",
     "steam oven"
   ],
-  "intro": "",
+  "intro": "Thin slices of Yukon Gold potato and sweet onion bake in cream infused with garlic and nutmeg. A brief turn under the broiler browns the Gruyère while the potatoes stay tender underneath. The estimated yield is six side portions, allowing 4 ounces of unpeeled potato per person.",
   "ingredientGroups": [
     {
       "title": "Ingredients",
       "items": [
         {
           "id": "potatoes",
-          "amount": 2,
-          "unit": "large",
+          "amount": 1.5,
+          "unit": "lb",
           "item": "Yukon Gold potatoes",
           "prep": ""
         },
         {
           "id": "onion",
           "amount": 1,
-          "unit": "",
-          "item": "large, sweet onion",
+          "unit": "large",
+          "item": "sweet onion",
           "prep": ""
         },
         {
           "id": "cream",
-          "amount": 1,
-          "unit": "pint",
-          "item": "heavy creme",
+          "amount": 2,
+          "unit": "cups",
+          "item": "heavy cream",
           "prep": ""
         },
         {
           "id": "garlic",
-          "amount": 0,
-          "unit": "3-4",
+          "amount": 4,
+          "unit": "",
           "item": "garlic cloves",
-          "prep": "smashed"
+          "prep": ""
         },
         {
           "id": "nutmeg",
@@ -58,24 +58,31 @@
           "prep": ""
         },
         {
-          "id": "seasoning",
-          "amount": 0,
-          "unit": "",
-          "item": "Salt and freshly ground black pepper",
-          "prep": ""
+          "id": "salt",
+          "amount": 1,
+          "unit": "tsp",
+          "item": "fine sea salt",
+          "prep": "divided"
+        },
+        {
+          "id": "pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "freshly ground black pepper",
+          "prep": "divided"
         },
         {
           "id": "thyme",
-          "amount": 0,
-          "unit": "",
-          "item": "Fresh thyme",
+          "amount": 1,
+          "unit": "tsp",
+          "item": "fresh thyme leaves",
           "prep": ""
         },
         {
           "id": "butter",
-          "amount": 0,
-          "unit": "",
-          "item": "Butter",
+          "amount": 1,
+          "unit": "tsp",
+          "item": "unsalted butter",
           "prep": ""
         },
         {
@@ -89,64 +96,47 @@
     }
   ],
   "miseEnPlace": [
-    "3-4 garlic cloves, smashed",
-    "½ tsp freshly grated nutmeg",
-    "½ cup grated Gruyère cheese"
+    "Set out a shallow, broiler-safe baking dish and a mandoline with a hand guard.",
+    "Weigh {{ingredient:potatoes}} before peeling. Peel {{ingredient:onion}}.",
+    "Peel and lightly smash {{ingredient:garlic}}. Keep the cloves in large pieces so you can remove them later.",
+    "Measure {{ingredient:cream}}, {{ingredient:nutmeg}}, {{ingredient:salt}} and {{ingredient:pepper}}.",
+    "Measure {{ingredient:thyme}}, {{ingredient:butter}} and {{ingredient:gruyere}}. Let the butter soften."
   ],
   "stepGroups": [
     {
-      "title": "Infuse the Creme:",
+      "title": "Infuse the cream",
       "items": [
-        "In a saucepan, combine the heavy cream, garlic, nutmeg, salt, and pepper.",
-        "Scald the creme, then remove from heat.",
-        "Let it sit for at least 10 minutes to infuse the garlic flavor; it can rest all the while you prepare the rest of the potatoes)"
+        "Preheat the steam oven to 425°F on Convection Humid. For six servings, use an 8-inch square, 2-inch-deep broiler-safe dish. For other yields, adjust the pan area to keep the layers the same depth.",
+        "Combine {{ingredient:cream}}, {{ingredient:garlic}} (lightly smashed) and {{ingredient:nutmeg}} in a saucepan. Set aside half of the {{ingredient:salt}} and half of the {{ingredient:pepper}} for layering. Stir the remaining salt and pepper into the cream.",
+        "Heat over medium-low heat until steam rises and tiny bubbles appear around the edge. Remove from the heat before the cream boils. Let the garlic steep for at least 10 minutes while you slice the vegetables."
       ]
     },
     {
-      "title": "Prepare the Potatoes & Onions:",
+      "title": "Slice the vegetables",
       "items": [
-        "Peel the potatoes and slice them ⅛ inch thick on a mandoline.",
-        "Keep them in cold water to prevent browning but dry them thoroughly before layering.",
-        "Slice the onion very thinly (thinner than the potatoes). This is hard to do on a mandoline. You will have to kind of spin the onion the last ¼ slice each time. You won’t be able to slice the entire onion; you won’t need all of it anyway."
+        "Peel {{ingredient:potatoes}} and slice ⅛ inch thick on a mandoline using the hand guard. If the slices need to wait, hold them briefly in cold water. Drain and pat thoroughly dry before layering.",
+        "Slice {{ingredient:onion}} thinner than the potatoes, about 1/16 inch thick. Use the hand guard and stop when it no longer holds the onion securely."
       ]
     },
     {
-      "title": "Prepare the Baking Dish:",
+      "title": "Layer the gratin",
       "items": [
-        "Preheat the steam oven to 425°F (Convection humid).",
-        "Grease a baking dish with butter."
+        "Coat the bottom and sides of the dish with {{ingredient:butter}}. Arrange a layer of slightly overlapping potato slices. Season lightly with the reserved salt and pepper.",
+        "Scatter a thin layer of onion over the potatoes. Divide {{ingredient:thyme}} among the onion layers. Repeat, seasoning as you go. Use only enough onion for thin, even layers and finish with potatoes alone.",
+        "Remove the garlic from the cream. Pour the warm cream slowly over the potatoes, pausing to let it settle. Stop when it just covers the top layer. Leave any excess in the saucepan."
       ]
     },
     {
-      "title": "Layer the Potatoes:",
+      "title": "Bake until tender",
       "items": [
-        "Arrange a layer of potatoes in the dish, slightly overlapping. Season lightly with salt and pepper. Then add a layer of onion slices and sprinkle with fresh thyme leaves.",
-        "Repeat until all potatoes are used, ensuring an even distribution. Make the last layer potatoes only."
+        "Bake on the center rack for 30–45 minutes. Start checking at 30 minutes. A thin knife should slip through the center without resistance and the top should be golden. If the top browns first, cover loosely with foil and continue baking until tender."
       ]
     },
     {
-      "title": "Add the Cream Mixture:",
+      "title": "Brown the Gruyère and rest",
       "items": [
-        "Remove the garlic from the cream mixture.",
-        "Pour the cream evenly over the potatoes, ensuring the liquid just covers the top layer."
-      ]
-    },
-    {
-      "title": "Bake the Gratin:",
-      "items": [
-        "Place the dish in the oven and bake for about 30-45 minutes, or until the potatoes are tender and the top is golden brown."
-      ]
-    },
-    {
-      "title": "Gratin:",
-      "items": [
-        "Sprinkle Gruyère over the top and blast under a broiler."
-      ]
-    },
-    {
-      "title": "Rest and Serve:",
-      "items": [
-        "Allow the gratin to rest for 10 minutes before serving. This helps the cream thicken and makes it easier to cut."
+        "Remove the dish and uncover it. Heat the broiler. Sprinkle {{ingredient:gruyere}} evenly over the potatoes. Broil about 6 inches from the heat until bubbling and browned, usually 1–3 minutes. Watch continuously.",
+        "Let the gratin rest for 10 minutes so the cream thickens and the layers hold together when cut."
       ]
     }
   ]
