@@ -1,0 +1,243 @@
+{
+  "id": "chicken-scarpariello",
+  "title": "Chicken Scarpariello",
+  "section": "",
+  "sortOrder": 0,
+  "category": "Mains",
+  "displayCategory": "Mains",
+  "cScale": 4,
+  "ldlActive": false,
+  "cScaleSummary": "C4 · Approximately 180 mg of cholesterol per serving, assuming about 150 g of raw thigh meat after boning and 2 oz of pork sausage per serving. Thigh size and sausage brand affect the estimate.",
+  "ldlActiveSummary": "Chicken thighs and sweet Italian pork sausage anchor the dish. The vegetables cook in the rendered fat, and the sauce incorporates the pan juices.",
+  "yield": 4,
+  "yieldUnit": "servings",
+  "tags": [],
+  "intro": "Pickled hot cherry peppers give this Italian American chicken and sausage braise its bite. A little of their brine sharpens the white wine and chicken stock, while sweet peppers and fennel sausage round out the sauce. Thick slices of garlic mellow in the oven, and a final spoonful of freshly grated garlic brings the flavor back up front. Allow 2–4 hours for the dry brine, about 20 minutes for prep and an hour for cooking.",
+  "ingredientGroups": [
+    {
+      "title": "Dry-brine the chicken",
+      "items": [
+        {
+          "id": "thighs",
+          "amount": 4,
+          "unit": "",
+          "item": "bone-in, skinless chicken thighs",
+          "prep": "about 7 oz each, trimmed"
+        },
+        {
+          "id": "salt",
+          "amount": 1,
+          "unit": "tsp",
+          "item": "Diamond Crystal kosher salt",
+          "prep": "plus more to taste at the finish"
+        },
+        {
+          "id": "pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "freshly ground black pepper",
+          "prep": "plus more to taste at the finish"
+        }
+      ]
+    },
+    {
+      "title": "Brown the sausage and chicken",
+      "items": [
+        {
+          "id": "oil",
+          "amount": 1,
+          "unit": "tsp",
+          "item": "extra-virgin olive oil",
+          "prep": ""
+        },
+        {
+          "id": "sausage",
+          "amount": 8,
+          "unit": "oz",
+          "item": "sweet Italian pork sausage with fennel",
+          "prep": "whole links"
+        }
+      ]
+    },
+    {
+      "title": "Sauté the vegetables",
+      "items": [
+        {
+          "id": "onion",
+          "amount": 1,
+          "unit": "",
+          "item": "medium onion",
+          "prep": "cut into ½-inch wedges"
+        },
+        {
+          "id": "bell",
+          "amount": 1,
+          "unit": "",
+          "item": "red bell pepper",
+          "prep": "cut into wide strips"
+        },
+        {
+          "id": "garlic",
+          "amount": 6,
+          "unit": "",
+          "item": "large garlic cloves",
+          "prep": "thickly sliced"
+        },
+        {
+          "id": "cherries",
+          "amount": 5,
+          "unit": "",
+          "item": "pickled hot cherry peppers",
+          "prep": "brine reserved, stemmed and quartered"
+        },
+        {
+          "id": "oregano",
+          "amount": 0.75,
+          "unit": "tsp",
+          "item": "dried Italian oregano",
+          "prep": ""
+        },
+        {
+          "id": "thyme",
+          "amount": 1.5,
+          "unit": "tsp",
+          "item": "fresh thyme leaves",
+          "prep": ""
+        },
+        {
+          "id": "flakes",
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "crushed red pepper flakes",
+          "prep": ""
+        },
+        {
+          "id": "bay",
+          "amount": 1,
+          "unit": "",
+          "item": "fresh bay leaf",
+          "prep": ""
+        }
+      ]
+    },
+    {
+      "title": "Make the sauce and braise",
+      "items": [
+        {
+          "id": "wine",
+          "amount": 0.6666666666666666,
+          "unit": "cup",
+          "item": "dry white wine",
+          "prep": ""
+        },
+        {
+          "id": "stock",
+          "amount": 1.25,
+          "unit": "cups",
+          "item": "rich unsalted chicken stock",
+          "prep": ""
+        },
+        {
+          "id": "brine",
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "hot cherry pepper brine",
+          "prep": ""
+        }
+      ]
+    },
+    {
+      "title": "Finish and serve",
+      "items": [
+        {
+          "id": "garlic-oil",
+          "amount": 1,
+          "unit": "tsp",
+          "item": "extra-virgin olive oil",
+          "prep": "for the garlic"
+        },
+        {
+          "id": "finish-garlic",
+          "amount": 2,
+          "unit": "",
+          "item": "garlic cloves",
+          "prep": "finely grated"
+        },
+        {
+          "id": "vinegar",
+          "amount": 2,
+          "unit": "tsp",
+          "item": "white wine vinegar",
+          "prep": "up to this amount, to taste"
+        },
+        {
+          "id": "finish-oil",
+          "amount": 2,
+          "unit": "tsp",
+          "item": "extra-virgin olive oil",
+          "prep": "to finish"
+        },
+        {
+          "id": "parsley",
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "chopped flat-leaf parsley",
+          "prep": "for the sauce"
+        },
+        {
+          "id": "garnish",
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "chopped flat-leaf parsley",
+          "prep": "to garnish"
+        }
+      ]
+    }
+  ],
+  "miseEnPlace": [
+    "Set out a rimmed tray, a wide ovenproof sauté pan, an instant-read thermometer and a serving platter. Choose a pan that holds the thighs in one layer.",
+    "Trim excess fat from the thighs and start the dry brine before preparing the vegetables.",
+    "While the chicken brines, cut the onion into ½-inch wedges and the bell pepper into wide strips. Drain the cherry peppers, reserving the brine, then stem and quarter them.",
+    "Slice the braising garlic thickly. Keep the finishing cloves whole until the sauce reduces. Strip the thyme leaves and chop the parsley.",
+    "Measure the wine, unsalted stock and reserved brine separately. Keep the sausage links whole for browning."
+  ],
+  "stepGroups": [
+    {
+      "title": "Dry-brine the chicken",
+      "items": [
+        "Pat {{quantity:thighs}} bone-in, skinless chicken thighs dry. Season both sides with {{quantity:salt}} Diamond Crystal kosher salt and {{quantity:pepper}} freshly ground black pepper. Refrigerate uncovered on the tray for 2–4 hours."
+      ]
+    },
+    {
+      "title": "Brown the sausage and chicken",
+      "items": [
+        "Preheat the convection oven to 375°F. Heat {{quantity:oil}} extra-virgin olive oil in the sauté pan over medium heat. Brown {{quantity:sausage}} sweet Italian sausage on all sides, 6–8 minutes. Transfer to a cutting board.",
+        "Pat the thighs dry again. Raise the heat to medium-high. Sear smooth side down without moving them for 4–5 minutes. Turn and cook another 2–3 minutes. Transfer to a plate.",
+        "Leave a thin coating of fat in the pan, about 1 tbsp for a 12-inch pan. Keep all the browned bits. Slice the partially cooked sausage diagonally into 1-inch pieces."
+      ]
+    },
+    {
+      "title": "Sauté the vegetables",
+      "items": [
+        "Cook {{quantity:onion}} medium onion in wedges and {{quantity:bell}} red bell pepper in strips in the reserved fat over medium-high heat for 6–8 minutes. Let the edges caramelize while the vegetables still hold their shape.",
+        "Add {{quantity:garlic}} thickly sliced garlic cloves and cook for 60–90 seconds. Stir in {{quantity:cherries}} quartered pickled hot cherry peppers, {{quantity:oregano}} dried Italian oregano, {{quantity:thyme}} fresh thyme leaves, {{quantity:flakes}} crushed red pepper flakes and {{quantity:bay}} fresh bay leaf. Cook for 1 minute, stirring often."
+      ]
+    },
+    {
+      "title": "Make the sauce and braise",
+      "items": [
+        "Pour in {{quantity:wine}} dry white wine and scrape up the browned bits. Boil until only one-third of the wine remains. Add {{quantity:stock}} rich unsalted chicken stock and {{quantity:brine}} hot cherry pepper brine. Simmer uncovered for 4–5 minutes.",
+        "Return the sausage and accumulated juices to the pan. Nestle the thighs smooth side up among the vegetables. The liquid should come about halfway up the meat. When scaling up, divide the braise between pans as needed to keep the chicken in one layer.",
+        "Braise uncovered in the oven for 20–30 minutes, basting once halfway through. Check the thickest part of each thigh away from the bone for 175–180°F and the center of the sausage for at least 160°F. Transfer the cooked meat to a clean warm platter and discard the bay leaf."
+      ]
+    },
+    {
+      "title": "Finish and serve",
+      "items": [
+        "Reduce the sauce over medium-high heat until it lightly coats a spoon. Lower the heat to medium. Push the vegetables aside to clear a spot near the edge of the pan. Cook {{quantity:garlic-oil}} extra-virgin olive oil and {{quantity:finish-garlic}} finely grated garlic cloves in the cleared spot for 20–30 seconds, then stir into the sauce.",
+        "Taste before adding vinegar. Stir in up to {{quantity:vinegar}} white wine vinegar a little at a time, stopping when the sauce tastes bright and balanced.",
+        "Off the heat, swirl in {{quantity:finish-oil}} extra-virgin olive oil and {{quantity:parsley}} chopped flat-leaf parsley. Adjust the kosher salt and black pepper to taste. Arrange the chicken and sausage over the vegetables, spoon the sauce generously over the meat and finish with {{quantity:garnish}} chopped flat-leaf parsley."
+      ]
+    }
+  ]
+}
