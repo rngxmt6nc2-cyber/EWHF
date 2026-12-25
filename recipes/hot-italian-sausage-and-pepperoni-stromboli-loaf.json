@@ -7,54 +7,54 @@
   "displayCategory": "Mains",
   "cScale": 3,
   "ldlActive": false,
-  "cScaleSummary": "C3 · Approximately 135 mg of cholesterol per serving, assuming pork sausage and a light coating of egg wash. Meat and cheese brands and the amount of wash used can shift the estimate.",
-  "ldlActiveSummary": "The filling centers on pork sausage, pepperoni and three cheeses. The loaf contains no substantial serving of an LDL-lowering ingredient.",
-  "yield": 6,
+  "cScaleSummary": "C3 · Approximately 78 mg of cholesterol per serving from Genoa salami, pepperoni, provolone, butter and a thin coating of egg wash. The estimate assumes about a tablespoon of prepared wash adheres to each loaf. Deli brands and the amount of wash used can shift the estimate into C2.",
+  "ldlActiveSummary": "Cured meats, provolone and garlic butter contribute saturated fat. The dough uses refined flour, and the sesame topping supplies little fiber per serving.",
+  "yield": 4,
   "yieldUnit": "servings",
   "tags": [],
-  "intro": "Two broad spirals of Italian bread wrap around browned sausage, pepperoni, mushrooms and sweet onions. Pickled jalapeños cut through the richness, and mild black olive rings tuck into the melted provolone and mozzarella. Brush the sesame crust with garlic butter while it’s hot and serve the marinara alongside.",
+  "intro": "A light dusting of garlic and freshly crushed fennel scents the bread between broad spirals of Genoa salami, pepperoni and provolone. Cutting thick deli rounds into batons gives each slice distinct pockets of cured meat and melted cheese. Leave space between the rows so the bread can rise around them. Brush the crisp sesame crust with garlic butter and serve warm marinara alongside.",
   "ingredientGroups": [
     {
       "title": "Same-day dough",
       "items": [
         {
           "id": "flour",
-          "amount": 500,
+          "amount": 333,
           "unit": "g",
           "item": "bread flour",
           "prep": ""
         },
         {
           "id": "yeast",
-          "amount": 1,
+          "amount": 0.67,
           "unit": "g",
           "item": "instant yeast",
           "prep": ""
         },
         {
           "id": "malt",
-          "amount": 1.25,
+          "amount": 0.83,
           "unit": "g",
           "item": "diastatic barley malt powder",
           "prep": ""
         },
         {
           "id": "water",
-          "amount": 315,
+          "amount": 210,
           "unit": "g",
           "item": "water",
           "prep": "room temperature"
         },
         {
           "id": "salt",
-          "amount": 12,
+          "amount": 8,
           "unit": "g",
           "item": "fine sea salt",
           "prep": ""
         },
         {
           "id": "oil",
-          "amount": 15,
+          "amount": 10,
           "unit": "g",
           "item": "extra-virgin olive oil",
           "prep": ""
@@ -65,88 +65,39 @@
       "title": "Filling",
       "items": [
         {
-          "id": "sausage",
-          "amount": 1,
-          "unit": "lb",
-          "item": "hot Italian pork sausage",
-          "prep": "casings removed"
-        },
-        {
-          "id": "mushrooms",
-          "amount": 4,
-          "unit": "oz",
-          "item": "jarred sliced mushrooms",
-          "prep": "drained weight"
-        },
-        {
-          "id": "onion",
-          "amount": 1,
-          "unit": "",
-          "item": "medium yellow onion",
-          "prep": "thinly sliced"
-        },
-        {
-          "id": "oregano",
-          "amount": 1,
-          "unit": "tsp",
-          "item": "dried oregano",
-          "prep": ""
-        },
-        {
           "id": "garlic",
-          "amount": 0.5,
+          "amount": 0.166667,
           "unit": "tsp",
           "item": "granulated garlic",
           "prep": ""
         },
         {
-          "id": "pepper",
-          "amount": 0.25,
+          "id": "fennel",
+          "amount": 0.166667,
           "unit": "tsp",
-          "item": "freshly ground black pepper",
-          "prep": ""
-        },
-        {
-          "id": "pepperoni",
-          "amount": 4,
-          "unit": "oz",
-          "item": "thinly sliced pepperoni",
-          "prep": ""
-        },
-        {
-          "id": "olives",
-          "amount": 0.333333,
-          "unit": "cup",
-          "item": "canned sliced black olives",
-          "prep": "drained"
-        },
-        {
-          "id": "jalapenos",
-          "amount": 0.25,
-          "unit": "cup",
-          "item": "pickled jalapeño slices",
-          "prep": "drained"
+          "item": "fennel seeds",
+          "prep": "measure before crushing"
         },
         {
           "id": "provolone",
           "amount": 4,
           "unit": "oz",
-          "item": "thinly sliced provolone",
-          "prep": ""
+          "item": "provolone",
+          "prep": "½-inch-thick deli rounds"
         },
         {
-          "id": "mozzarella",
-          "amount": 8,
-          "unit": "oz",
-          "item": "low-moisture whole-milk mozzarella",
-          "prep": "freshly shredded"
+          "id": "salami",
+          "amount": 76,
+          "unit": "g",
+          "item": "Genoa salami",
+          "prep": "½-inch-thick deli rounds"
         },
         {
-          "id": "romano",
-          "amount": 2,
-          "unit": "tbsp",
-          "item": "finely grated Pecorino Romano",
-          "prep": ""
+          "id": "pepperoni",
+          "amount": 76,
+          "unit": "g",
+          "item": "large-diameter deli pepperoni",
+          "prep": "½-inch-thick rounds"
         }
       ]
     },
@@ -169,7 +120,7 @@
         },
         {
           "id": "sesame",
-          "amount": 1.5,
+          "amount": 1,
           "unit": "tbsp",
           "item": "sesame seeds",
           "prep": ""
@@ -181,49 +132,49 @@
       "items": [
         {
           "id": "moil",
-          "amount": 1,
-          "unit": "tbsp",
+          "amount": 2,
+          "unit": "tsp",
           "item": "extra-virgin olive oil",
           "prep": ""
         },
         {
           "id": "mgarlic",
-          "amount": 3,
+          "amount": 2,
           "unit": "",
           "item": "garlic cloves",
           "prep": "thinly sliced"
         },
         {
           "id": "flakes",
-          "amount": 0.25,
+          "amount": 0.166667,
           "unit": "tsp",
           "item": "crushed red pepper flakes",
           "prep": ""
         },
         {
           "id": "tomatoes",
-          "amount": 14,
+          "amount": 9.333333,
           "unit": "oz",
           "item": "canned crushed Italian tomatoes",
           "prep": ""
         },
         {
           "id": "moregano",
-          "amount": 0.5,
+          "amount": 0.333333,
           "unit": "tsp",
           "item": "dried oregano",
           "prep": ""
         },
         {
           "id": "msalt",
-          "amount": 0.25,
+          "amount": 0.166667,
           "unit": "tsp",
           "item": "kosher salt",
           "prep": "or to taste"
         },
         {
           "id": "basil",
-          "amount": 4,
+          "amount": 3,
           "unit": "",
           "item": "fresh basil leaves",
           "prep": "torn"
@@ -235,37 +186,30 @@
       "items": [
         {
           "id": "butter",
-          "amount": 2,
-          "unit": "tbsp",
+          "amount": 4,
+          "unit": "tsp",
           "item": "unsalted butter",
           "prep": ""
         },
         {
           "id": "foil",
-          "amount": 1,
-          "unit": "tbsp",
+          "amount": 2,
+          "unit": "tsp",
           "item": "extra-virgin olive oil",
           "prep": ""
         },
         {
           "id": "fgarlic",
-          "amount": 2,
+          "amount": 1,
           "unit": "",
-          "item": "garlic cloves",
+          "item": "garlic clove",
           "prep": "finely minced"
         },
         {
           "id": "parsley",
-          "amount": 1,
-          "unit": "tbsp",
-          "item": "finely chopped Italian parsley",
-          "prep": ""
-        },
-        {
-          "id": "fromano",
           "amount": 2,
-          "unit": "tbsp",
-          "item": "finely grated Pecorino Romano",
+          "unit": "tsp",
+          "item": "finely chopped Italian parsley",
           "prep": ""
         }
       ]
@@ -273,9 +217,8 @@
   ],
   "miseEnPlace": [
     "Set out a gram scale, stand mixer with dough hook, covered container and rolling pin. Use a precision scale for the yeast and malt.",
-    "Check that the oven and parchment-lined baking sheet will accommodate a 15-inch loaf. Have a wide skillet, cooling tray, saucepan, pastry brush, instant-read thermometer and wire rack ready.",
-    "While the dough rises, slice the onion, squeeze the mushrooms dry and blot the olive rings and jalapeños thoroughly. Roughly chop the jalapeños.",
-    "Shred the mozzarella and divide it equally. Keep the two portions of Romano separate.",
+    "Line a baking sheet with parchment. Set out a mortar and pestle, pastry brush, small saucepan, instant-read thermometer and wire rack.",
+    "Remove any casings or rind from the deli rounds. Keep the meat and cheese chilled for clean cuts.",
     "Slice the garlic for the marinara and mince the garlic for the butter. Chop the parsley."
   ],
   "stepGroups": [
@@ -291,32 +234,31 @@
       "title": "Let the dough rise",
       "items": [
         "Transfer the dough to a lightly oiled container, mark its starting height and cover. After 1 hour, stretch one edge up and fold it across the center. Rotate a quarter turn and repeat until all four sides have been folded. Cover and repeat the set of folds 1 hour later.",
-        "At about 75°F, allow roughly 6–7 hours total for the first rise, including the folds. Start checking after 4 hours. The dough is ready when its volume has increased by 75–100%. If it’s ready early, refrigerate it covered and bring it out about 45 minutes before shaping."
+        "At 75–77°F, start checking the dough after 3 hours, including the folds. The first rise may take 6–7 hours. Shape when the dough has increased in volume by 75–100%. If it rises early, refrigerate covered and take it out about 45 minutes before shaping."
       ]
     },
     {
-      "title": "Brown and cool the filling",
+      "title": "Prepare the seasoning and batons",
       "items": [
-        "Begin preparing the filling about 75 minutes before shaping the dough. Brown {{quantity:sausage}} hot Italian sausage over medium-high heat, breaking it into ¼-inch crumbles. Let the pieces brown between stirs and cook through to 160°F. Transfer to a paper-lined tray. Leave about a tablespoon of fat in the skillet per loaf.",
-        "Sauté {{quantity:mushrooms}} drained mushrooms in the sausage fat until browned, 5–7 minutes. Add {{quantity:onion}} thinly sliced yellow onion and cook for 8–10 minutes, until golden and the pan is dry. Stir in {{quantity:oregano}} oregano, {{quantity:garlic}} granulated garlic and {{quantity:pepper}} black pepper for the last 30 seconds. Spread on the tray.",
-        "Wipe the skillet dry. Warm {{quantity:pepperoni}} pepperoni in batches just until the fat begins to melt. Blot while still pliable. Refrigerate the filling in shallow layers until cool."
+        "Lightly crush {{quantity:fennel}} fennel seeds in a mortar, leaving some texture. Mix with {{quantity:garlic}} granulated garlic.",
+        "Cut the ½-inch-thick rounds of {{quantity:provolone}} provolone, {{quantity:salami}} Genoa salami and {{quantity:pepperoni}} pepperoni into ½-inch-wide strips. Keep the batons as long as the rounds allow. Save shorter pieces to fill out the rows."
       ]
     },
     {
       "title": "Build the spirals",
       "items": [
-        "For each loaf, gently roll 844 g of dough into a 17 × 22-inch rectangle with a short edge facing you. If it pulls back, cover and rest for 10–15 minutes before continuing.",
-        "Leave an inch bare on each side and 2 inches at the far edge. Lay down {{quantity:provolone}} provolone, then the pepperoni. Scatter half of the {{quantity:mozzarella}} shredded mozzarella over the meat.",
-        "Spread the sausage, mushrooms and onions evenly. Scatter {{quantity:olives}} black olive rings and {{quantity:jalapenos}} chopped pickled jalapeños across the filling. Finish with the remaining mozzarella and {{quantity:romano}} Romano.",
+        "For each 12-inch loaf, roll about 562 g of dough into a 14 × 18-inch rectangle with a short side facing you. If the dough springs back, cover and rest for 10–15 minutes before continuing.",
+        "Leave a 1-inch border on both sides and 2 inches at the far edge. Dust the dough evenly with the garlic and fennel, keeping the borders clean.",
+        "Lay the batons end to end in rows parallel to the short edge. Start with provolone, then Genoa salami, then provolone, then pepperoni. Continue alternating cheese and meat until the filling is distributed. Space the rows across the dough, leaving bare dough between them. Stagger any gaps in the rows.",
         "Fold the side margins inward. Fold the near edge over the first 3 inches of filling to form a broad, flat center. Roll away from you for about two broad turns, guiding the filling inward without squeezing the dough. Dampen the bare edge, pinch the seam shut and tuck the ends under. Set seam-side down on the lined baking sheet."
       ]
     },
     {
       "title": "Proof and bake",
       "items": [
-        "Cover loosely and proof for 30–45 minutes, until visibly puffy. While the loaf proofs, preheat the oven to 375°F conventional or 350°F convection without steam. Position a rack just below center.",
+        "Cover loosely and proof at room temperature until visibly puffy and about a third larger, usually 30–45 minutes. Check after 20 minutes. Meanwhile, preheat the oven to 375°F conventional or 350°F convection without steam. Position a rack just below center.",
         "Once the loaf is puffy, beat {{quantity:egg}} large egg with {{quantity:wash}} water. Brush a thin coat over the loaf, discard excess wash and sprinkle with {{quantity:sesame}} sesame seeds. Cut four diagonal vents just through the outer dough.",
-        "Bake for 50–65 minutes, rotating halfway through. Tent loosely with foil if the crust darkens early. Probe sideways into the innermost bread spiral in several places, avoiding melted cheese. Aim for 195–200°F in the dough. Allow extra time if needed."
+        "Rotate the pan after 20 minutes. Start checking after 40 minutes and allow roughly 45–60 minutes total. Tent loosely with foil if the crust darkens early. Probe sideways into the innermost bread spiral in several places, avoiding melted cheese. Aim for 195–200°F in the dough. Allow extra time if needed."
       ]
     },
     {
@@ -328,8 +270,8 @@
     {
       "title": "Finish and rest",
       "items": [
-        "Just before the loaf is done, melt {{quantity:butter}} unsalted butter with {{quantity:foil}} olive oil over low heat. Add {{quantity:fgarlic}} minced garlic cloves and cook gently for 1–2 minutes without browning. Remove from the heat and stir in {{quantity:parsley}} parsley.",
-        "Transfer the hot loaf to a wire rack. Brush with the garlic butter and sprinkle with {{quantity:fromano}} Romano. Rest for at least 25 minutes so the filling sets. Cut into 1¼-inch slices with a serrated knife and serve with the warm marinara for dipping."
+        "Just before the loaf is done, melt {{quantity:butter}} unsalted butter with {{quantity:foil}} olive oil over low heat. Add {{quantity:fgarlic}} minced garlic clove and cook gently for 1–2 minutes without browning. Remove from the heat and stir in {{quantity:parsley}} parsley.",
+        "Transfer the loaf to a wire rack and immediately brush the crust with warm garlic butter. Rest for 30 minutes to let the cheese set. Cut across the loaf with a serrated knife and serve with warm marinara for dipping."
       ]
     }
   ]
