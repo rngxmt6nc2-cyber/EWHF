@@ -12,7 +12,7 @@
   "yield": 4,
   "yieldUnit": "servings",
   "tags": [],
-  "intro": "A modern fusion of Chinese hot mustard and Japanese miso, this sauce brings volcanic heat with a deep savory backbone. Serve it with dumplings, seitan bites, or crispy tofu. It is sharp, addictive, and alive with enzyme-driven fire. ",
+  "intro": "Chinese hot mustard and Japanese red miso give this sauce two distinct kinds of intensity. The mustard hits first with a sharp, nose-clearing heat. The mellow, salty depth of the miso lingers after the heat subsides.",
   "ingredientGroups": [
     {
       "title": "Mustard Base",
@@ -81,7 +81,7 @@
     {
       "title": "Finish the Sauce",
       "items": [
-        "After the resting period, whisk in the red miso paste, coconut aminos, rice vinegar, and sea salt until smooth. Serve immediately for maximum heat, since the pungency fades quickly as the volatile compounds dissipate."
+        "After the resting period, whisk in the red miso paste, coconut aminos, rice vinegar, and sea salt until smooth. Serve immediately with dumplings, seitan bites or crispy tofu for maximum heat, since the pungency fades quickly as the volatile compounds dissipate."
       ]
     }
   ]

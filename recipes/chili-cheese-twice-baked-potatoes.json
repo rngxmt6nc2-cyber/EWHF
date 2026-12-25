@@ -12,7 +12,7 @@
   "yield": 2,
   "yieldUnit": "servings",
   "tags": [],
-  "intro": "A chili-cheese baked potato with the creamy center and crisp shell of a twice-baked potato. Nonfat Greek yogurt, a little skim milk, and reduced-fat sharp cheddar enrich the fluffy potato without butter. A thick layer of smoky plant-crumble chili sits in a shallow well on top, keeping the tomato and spice distinct from the creamy filling. A cool yogurt finish and a little raw onion sharpen each bite. Contains dairy; check the crumbles for soy or wheat.",
+  "intro": "A chili-cheese baked potato with the creamy center and crisp shell of a twice-baked potato. Nonfat Greek yogurt, a little skim milk, and reduced-fat sharp cheddar enrich the fluffy potato without butter. A thick layer of smoky plant-crumble chili sits in a shallow well on top, keeping the tomato and spice distinct from the creamy filling. A cool yogurt finish and a little raw onion sharpen each bite.",
   "ingredientGroups": [
     {
       "title": "Potatoes and Filling",
@@ -171,6 +171,7 @@
     }
   ],
   "miseEnPlace": [
+    "This recipe contains dairy. Check the plant-based crumbles for soy or wheat.",
     "Scrub and thoroughly dry {{ingredient:russet-potatoes}}. Pierce each potato several times with a fork. Measure {{ingredient:skin-olive-oil}}.",
     "Finely dice {{ingredient:yellow-onion}}. Set aside one quarter of the prepared onion for the finish and use the remaining three quarters in the chili. Mince {{ingredient:garlic}}.",
     "Measure {{ingredient:plant-based-crumbles}} and check the package cooking directions. Keep frozen crumbles frozen until needed; this recipe does not use dry textured vegetable protein.",

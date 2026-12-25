@@ -12,7 +12,7 @@
   "yield": 4,
   "yieldUnit": "servings",
   "tags": [],
-  "intro": "Miso-gochujang soba, seasoned pork tenderloin, maitake, cremini, and leeks beneath a golden puff-pastry lid. Allow approximately 45 minutes of preparation plus cooling, and 25–35 minutes of baking. Use one ovenproof 14–16-ounce bowl per serving, preferably with a rim no wider than 5 inches. The broth lightly moistens the soba and leaves a little savory juice at the bottom; this is a layered dish, not soup. Gochujang often contains refined sugar; check its ingredients if avoiding added refined sugar.",
+  "intro": "A golden puff-pastry lid crowns each bowl of miso-gochujang soba, tender pork medallions, maitake, cremini and leeks. The flaky crust gives way to distinct layers of noodles, pork and mushrooms, with just a little savory broth at the bottom.",
   "ingredientGroups": [
     {
       "title": "Pork",
@@ -202,10 +202,11 @@
     }
   ],
   "miseEnPlace": [
+    "Allow approximately 45 minutes of preparation plus cooling, and 25–35 minutes of baking. Check the gochujang label if avoiding added refined sugar.",
     "Have {{ingredient:cremini}}, {{ingredient:leek}}, {{ingredient:pork-garlic}} and {{ingredient:leek-garlic}} ready.",
     "Cover {{ingredient:maitake}} generously with warm water. Soak until fully pliable, approximately 20–30 minutes or according to package directions. Lift out, rinse away grit and squeeze dry. Trim tough stems and chop. Pass the soaking liquid through a coffee filter or a paper-towel-lined fine sieve; measure and reserve {{ingredient:soaking-liquid}}.",
     "Have {{ingredient:pork}} ready. Keep refrigerated until the searing step.",
-    "Keep {{ingredient:pastry}} refrigerated. Set out one ovenproof 14–16-ounce bowl per serving, a metal baking sheet, a pastry brush and an instant-read thermometer."
+    "Keep {{ingredient:pastry}} refrigerated. Set out one ovenproof 14–16-ounce bowl per serving, a metal baking sheet, a pastry brush and an instant-read thermometer. Choose bowls with rims no wider than 5 inches if possible."
   ],
   "stepGroups": [
     {

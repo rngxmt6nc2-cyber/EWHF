@@ -12,7 +12,7 @@
   "yield": 4,
   "yieldUnit": "servings",
   "tags": [],
-  "intro": "Fried rice turns cooked rice into a dish with a texture of its own: loose grains, lightly toasted edges, and small bites of vegetables and egg. This takeout-style version is meant to sit beside a saucy main course, so the seasoning stays restrained. White pepper gives it a familiar warmth, ginger adds a sharper note, and water chestnuts keep a clean crunch. Cook the eggs separately so they remain distinct, then fold them in at the end. Cold rice and a hot, uncrowded pan make the difference.",
+  "intro": "Fried rice turns cooked rice into a dish with a texture of its own: loose grains, lightly toasted edges, and small bites of vegetables and egg. This takeout-style version is meant to sit beside a saucy main course, so the seasoning stays restrained. White pepper gives it a familiar warmth, ginger adds a sharper note, and water chestnuts keep a clean crunch.",
   "ingredientGroups": [
     {
       "title": "Eggs",
@@ -128,7 +128,7 @@
     {
       "title": "Fry the Rice",
       "items": [
-        "Add the prepared {{ingredient:cooked-rice}}. Spread it across the hot pan and leave undisturbed for about 30 seconds. Toss and stir-fry for 2-3 minutes, breaking up clumps and letting some grains toast. Add the prepared {{ingredient:peas}} and stir-fry for about 30 seconds. Cook larger yields in batches so the rice fries rather than steams."
+        "Add the prepared {{ingredient:cooked-rice}}. Keep the pan uncrowded. Spread the rice across the hot pan and leave undisturbed for about 30 seconds. Toss and stir-fry for 2-3 minutes, breaking up clumps and letting some grains toast. Add the prepared {{ingredient:peas}} and stir-fry for about 30 seconds. Cook larger yields in batches so the rice fries rather than steams."
       ]
     },
     {

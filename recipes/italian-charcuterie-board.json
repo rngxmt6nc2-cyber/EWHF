@@ -12,7 +12,7 @@
   "yield": 8,
   "yieldUnit": "tasting portions",
   "tags": [],
-  "intro": "Sharp provolone and creamy Brie share the board with cured meats, marinated vegetables and fruit. Try a dried fig with Gorgonzola dolce, a loose fold of prosciutto and a drizzle of wildflower honey.",
+  "intro": "Sharp provolone, creamy Brie and Gorgonzola dolce share this Italian board with cured meats, marinated vegetables and fruit. The salty prosciutto and tangy blue cheese find a sweet counterpart in dried figs and wildflower honey.",
   "ingredientGroups": [
     {
       "title": "Set out the bowls",
@@ -212,7 +212,8 @@
     {
       "title": "Finish with bread and crackers",
       "items": [
-        "Thinly slice {{quantity:item42}} baguette. Arrange the slices with {{quantity:item40}} grissini and {{quantity:item41}} water crackers along a dry edge of the board."
+        "Thinly slice {{quantity:item42}} baguette. Arrange the slices with {{quantity:item40}} grissini and {{quantity:item41}} water crackers along a dry edge of the board.",
+        "Try a dried fig with Gorgonzola dolce, a loose fold of prosciutto and a drizzle of wildflower honey."
       ]
     }
   ]

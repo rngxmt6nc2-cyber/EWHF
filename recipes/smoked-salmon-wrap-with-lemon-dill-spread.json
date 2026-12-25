@@ -12,7 +12,7 @@
   "yield": 2,
   "yieldUnit": "wraps",
   "tags": [],
-  "intro": "Silky smoked salmon, crisp cucumber, ripe tomato, and a little red onion fill a soft tomato wrap with thick lemon-dill yogurt and a hand-chopped caper-parsley pesto. Lemon zest brings brightness without flooding the filling, and carefully dried vegetables help the wrap hold together. Allow about 20 minutes.",
+  "intro": "Silky smoked salmon, crisp cucumber, ripe tomato, and a little red onion fill a soft tomato wrap with thick lemon-dill yogurt and a hand-chopped caper-parsley pesto. Fresh lemon zest brings a bright citrus note to the rich salmon.",
   "ingredientGroups": [
     {
       "title": "Lemon-Dill Spread",
@@ -129,6 +129,7 @@
     }
   ],
   "miseEnPlace": [
+    "Allow about 20 minutes for preparation.",
     "Set out a cutting board, sharp knife, fine grater, measuring spoons, two small bowls, and paper towels.",
     "Prepare {{ingredient:cucumber}}, {{ingredient:tomato}}, and {{ingredient:red-onion}} as listed. Blot again until no visible surface moisture remains; do not salt the vegetables.",
     "Wash and dry the herbs, then prepare {{ingredient:dill}} and {{ingredient:parsley}}. Rinse and dry {{ingredient:capers}}.",

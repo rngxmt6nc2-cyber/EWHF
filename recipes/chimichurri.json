@@ -12,7 +12,7 @@
   "yield": 8,
   "yieldUnit": "servings",
   "tags": [],
-  "intro": "Argentine chimichurri is a sharp, herb-heavy sauce built for grilled meats, but it works just as well on roasted vegetables, beans, potatoes, grilled mushrooms, chicken, fish, or as a punchy sandwich spread. It should taste bright, garlicky, grassy, and a little aggressive. It is not pesto. Keep it loose, chopped, and vinegar-forward.",
+  "intro": "Argentine chimichurri is a loose, herb-rich sauce with a sharp red wine vinegar tang. Flecks of fresh herbs, garlic and shallot give it a coarse texture, and crushed red pepper leaves a little heat. Its bright, grassy flavor is a familiar counterpoint to the smoky richness of Argentine grilled meats.",
   "ingredientGroups": [
     {
       "title": "Herb base",
@@ -137,7 +137,8 @@
     {
       "title": "Rest before serving",
       "items": [
-        "Let it sit at least 30 minutes before serving. Taste and adjust only with salt or vinegar. It should be sharper than you think when tasted by itself, because grilled food will tame it."
+        "Let it sit at least 30 minutes before serving. Taste and adjust only with salt or vinegar. It should be sharper than you think when tasted by itself, because grilled food will tame it.",
+        "Spoon over grilled meats, chicken, fish, roasted vegetables, mushrooms, beans or potatoes, or use as a sandwich spread."
       ]
     },
     {

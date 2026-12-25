@@ -12,7 +12,7 @@
   "yield": 6,
   "yieldUnit": "servings",
   "tags": [],
-  "intro": "Tender chicken, crisp broccoli, and a glossy brown sauce make this a familiar Chinese American takeout dinner. The cooking follows the rhythm of a quick stir-fry: prepare everything first, sear the chicken, cook the vegetables, and bring them together only at the end. Water chestnuts keep their crunch, while straw mushrooms add a soft contrast. This version gives the broccoli more room on the plate and keeps the sauce savory rather than sweet. Serve it with fried rice so the sauce can run into the grains.",
+  "intro": "Tender chicken, crisp broccoli and a glossy brown sauce make this a familiar Chinese American takeout dinner. Water chestnuts add a clean crunch alongside the softer straw mushrooms. Broccoli takes up a generous share of the plate, with plenty of savory sauce caught in the florets.",
   "ingredientGroups": [
     {
       "title": "Chicken",
@@ -187,7 +187,8 @@
   "miseEnPlace": [
     "Mix {{ingredient:chicken-breast}} with {{ingredient:marinade-soy-sauce}}, {{ingredient:marinade-shaoxing-wine}}, {{ingredient:marinade-water}}, {{ingredient:marinade-cornstarch}}, and {{ingredient:marinade-oil}}. Refrigerate for 15-20 minutes while preparing the remaining ingredients.",
     "Whisk {{ingredient:chicken-stock}}, {{ingredient:oyster-sauce}}, {{ingredient:sauce-soy-sauce}}, {{ingredient:sauce-shaoxing-wine}}, {{ingredient:sesame-oil}}, {{ingredient:white-pepper}}, and {{ingredient:sauce-cornstarch}} together in a bowl.",
-    "Have {{ingredient:yellow-onion}}, {{ingredient:broccoli}}, {{ingredient:water-chestnuts}}, {{ingredient:straw-mushrooms}}, {{ingredient:garlic}}, and {{ingredient:ginger}} ready. Drain the canned vegetables thoroughly so they do not dilute the sauce."
+    "Have {{ingredient:yellow-onion}}, {{ingredient:broccoli}}, {{ingredient:water-chestnuts}}, {{ingredient:straw-mushrooms}}, {{ingredient:garlic}}, and {{ingredient:ginger}} ready. Drain the canned vegetables thoroughly so they do not dilute the sauce.",
+    "Have all the ingredients ready before heating the pan. The stir-fry moves quickly."
   ],
   "stepGroups": [
     {

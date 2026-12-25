@@ -12,7 +12,7 @@
   "yield": 4,
   "yieldUnit": "servings",
   "tags": [],
-  "intro": "Maduros turn very ripe plantains into a deeply caramelized side with crisp, bronzed edges and a soft, custardy center. The key is patience before cooking: plantains with mostly black skins contain more developed sugar and fry sweeter and more tender than yellow or green fruit. Moderate heat gives the slices time to soften before their surfaces become too dark.",
+  "intro": "Maduros are sweet, ripe plantains with deeply caramelized edges and soft, custardy centers. Beneath the bronzed surface, the fruit has a mellow sweetness that makes a welcome contrast to savory rice and beans.",
   "ingredientGroups": [
     {
       "title": "Fried Plantains",
@@ -49,6 +49,7 @@
     }
   ],
   "miseEnPlace": [
+    "Choose plantains with mostly black skins. They will be sweeter and more tender than yellow or green fruit.",
     "Trim the ends from {{ingredient:ripe-plantains}}, score each skin lengthwise, remove the skins, and cut the fruit on a sharp diagonal into 1-inch-thick slices.",
     "Measure {{ingredient:avocado-oil}} and {{ingredient:kosher-salt}}; cut {{ingredient:lime}} into wedges if using.",
     "Set a wire rack inside a rimmed sheet pan for draining the fried plantains."

@@ -12,7 +12,7 @@
   "yield": 12,
   "yieldUnit": "three-bite appetizers",
   "tags": [],
-  "intro": "Ground chicken, lime, fish sauce, Thai basil, and two fresh chilies make a bright, savory laab served on puffed rice-paper bases. Finely minced serrano distributes heat through the dressing; sliced Thai chilies add concentrated bursts and a lingering finish. Pepper strength and individual perception vary. Toasted sticky rice supplies a nutty aroma and fine sandy texture. This appetizer adapts the lime-and-toasted-rice style associated with Lao and northeastern Thai cooking, using Thai basil in place of mint. Each base holds approximately three bites; this is a passed appetizer rather than a full starter portion. Allow about 45 minutes.",
+  "intro": "Ground chicken, lime, fish sauce, Thai basil, and two fresh chilies make a bright, savory laab served on puffed rice-paper bases. Finely minced serrano distributes heat through the dressing; sliced Thai chilies add concentrated bursts and a lingering finish. Toasted sticky rice adds a nutty aroma and a fine, sandy texture. This three-bite appetizer draws on the lime and toasted rice characteristic of Lao and northeastern Thai laab, with fragrant Thai basil in place of mint.",
   "ingredientGroups": [
     {
       "title": "Toasted Sticky Rice",
@@ -127,6 +127,7 @@
     }
   ],
   "miseEnPlace": [
+    "Allow about 45 minutes for preparation and cooking. The heat of fresh chilies varies.",
     "Stage a dry skillet, mortar or spice grinder, wide nonstick skillet, 8-inch heavy saucepan, oil thermometer, instant-read thermometer, dry tongs, and a draining rack.",
     "Measure {{ingredient:sticky-rice}}, {{ingredient:chicken}}, and {{ingredient:water}}; keep the chicken refrigerated until cooking.",
     "Prepare {{ingredient:serrano}} and {{ingredient:thai-chili}} with gloves. Keep them separate.",
