@@ -1,0 +1,228 @@
+{
+  "id": "chicken-satsivi",
+  "title": "Chicken Satsivi",
+  "section": "",
+  "sortOrder": 0,
+  "category": "Mains",
+  "displayCategory": "Mains",
+  "cScale": 3,
+  "ldlActive": false,
+  "cScaleSummary": "C3 · Approximately 137 mg of cholesterol per serving, almost entirely from the skinless chicken thighs. The chicken stock contributes a small amount.",
+  "ldlActiveSummary": "Walnuts supply mostly unsaturated fat. The chicken and walnuts together contribute moderate saturated fat, and the sauce provides only modest fiber per serving.",
+  "yield": 4,
+  "yieldUnit": "servings",
+  "tags": [],
+  "intro": "Chicken satsivi is a Georgian dish of tender chicken in a velvety walnut sauce. Garlic, coriander and blue fenugreek give it a savory depth, with a hint of cinnamon and clove beneath the bright acidity of white wine vinegar.",
+  "ingredientGroups": [
+    {
+      "title": "Chicken",
+      "items": [
+        {
+          "id": "chicken",
+          "amount": 1.25,
+          "unit": "lb",
+          "item": "boneless, skinless chicken thighs",
+          "prep": "trimmed"
+        },
+        {
+          "id": "salt",
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "kosher salt",
+          "prep": ""
+        },
+        {
+          "id": "pepper",
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "freshly ground black pepper",
+          "prep": ""
+        },
+        {
+          "id": "oil",
+          "amount": 1,
+          "unit": "tsp",
+          "item": "olive oil",
+          "prep": ""
+        },
+        {
+          "id": "stock",
+          "amount": 1,
+          "unit": "cup",
+          "item": "unsalted chicken stock",
+          "prep": "regular strength"
+        }
+      ]
+    },
+    {
+      "title": "Walnut sauce",
+      "items": [
+        {
+          "id": "nuts",
+          "amount": 150,
+          "unit": "g",
+          "item": "raw shelled walnuts",
+          "prep": ""
+        },
+        {
+          "id": "blend",
+          "amount": 1,
+          "unit": "cup",
+          "item": "unsalted chicken stock",
+          "prep": "regular strength"
+        },
+        {
+          "id": "reserve",
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "unsalted chicken stock",
+          "prep": "regular strength"
+        },
+        {
+          "id": "onion-oil",
+          "amount": 1,
+          "unit": "tsp",
+          "item": "olive oil",
+          "prep": ""
+        },
+        {
+          "id": "onion",
+          "amount": 1,
+          "unit": "cup",
+          "item": "yellow onion",
+          "prep": "finely diced"
+        },
+        {
+          "id": "garlic",
+          "amount": 3,
+          "unit": "",
+          "item": "medium garlic cloves",
+          "prep": "roughly chopped"
+        },
+        {
+          "id": "coriander",
+          "amount": 1.5,
+          "unit": "tsp",
+          "item": "freshly ground coriander",
+          "prep": ""
+        },
+        {
+          "id": "fenugreek",
+          "amount": 1,
+          "unit": "tsp",
+          "item": "ground blue fenugreek",
+          "prep": ""
+        },
+        {
+          "id": "marigold",
+          "amount": 1,
+          "unit": "tsp",
+          "item": "ground dried marigold (Imeretian saffron)",
+          "prep": ""
+        },
+        {
+          "id": "aleppo",
+          "amount": 0.75,
+          "unit": "tsp",
+          "item": "Aleppo pepper",
+          "prep": ""
+        },
+        {
+          "id": "cinnamon",
+          "amount": 0.125,
+          "unit": "tsp",
+          "item": "ground cinnamon",
+          "prep": ""
+        },
+        {
+          "id": "cloves",
+          "amount": 0.0625,
+          "unit": "tsp",
+          "item": "ground cloves",
+          "prep": ""
+        },
+        {
+          "id": "sauce-salt",
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "kosher salt",
+          "prep": ""
+        },
+        {
+          "id": "vinegar",
+          "amount": 1.5,
+          "unit": "tbsp",
+          "item": "white wine vinegar",
+          "prep": ""
+        },
+        {
+          "id": "finish",
+          "amount": 1.5,
+          "unit": "tsp",
+          "item": "white wine vinegar",
+          "prep": "for finishing, to taste"
+        }
+      ]
+    },
+    {
+      "title": "Garnish",
+      "items": [
+        {
+          "id": "fruit",
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "pomegranate arils",
+          "prep": ""
+        },
+        {
+          "id": "herb",
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "fresh cilantro leaves",
+          "prep": ""
+        },
+        {
+          "id": "garnish",
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "raw walnuts",
+          "prep": "finely chopped"
+        }
+      ]
+    }
+  ],
+  "miseEnPlace": [
+    "Trim excess fat from the thighs and leave them whole.",
+    "For very concentrated, firmly gelled stock, mix equal parts stock and water before measuring the three portions.",
+    "Dice the onion and chop the peeled garlic.",
+    "Combine the coriander, blue fenugreek, marigold, Aleppo pepper, cinnamon and cloves.",
+    "Chop the garnish walnuts separately, pick the cilantro leaves and measure the pomegranate arils."
+  ],
+  "stepGroups": [
+    {
+      "title": "Braise the chicken",
+      "items": [
+        "Season {{quantity:chicken}} chicken thighs with {{ingredient:salt}} and {{ingredient:pepper}}. Heat {{ingredient:oil}} in a snug sauté pan over medium-high heat. Brown the thighs lightly, about 3 minutes per side. Use additional pans as needed to keep the thighs in one layer.",
+        "Add {{quantity:stock}} chicken stock, dividing it among the pans if necessary. Cover and simmer gently for 12–18 minutes, until the thickest part reaches 175°F. Transfer to a clean board. Strain the cooking liquid, skim the fat and set the liquid aside.",
+        "While the chicken cooks, warm {{quantity:blend}} chicken stock until lukewarm. Pour over {{quantity:nuts}} raw walnuts and soak for 10–15 minutes. Keep the soaking liquid."
+      ]
+    },
+    {
+      "title": "Make the walnut sauce",
+      "items": [
+        "Heat {{quantity:onion-oil}} olive oil in the emptied pan over medium-low heat. Soften {{quantity:onion}} finely diced yellow onion for 10–12 minutes without browning. Stir in the spice mixture for 30 seconds. Let cool until lukewarm.",
+        "Blend the walnuts and their soaking liquid in a Vitamix with the spiced onion, {{quantity:garlic}} chopped garlic cloves and {{quantity:sauce-salt}} kosher salt. Start low and increase speed gradually. Add cooled braising liquid as needed to keep the mixture moving. Stop as soon as smooth.",
+        "Return the sauce to the pan. Gradually stir in enough remaining braising liquid to reach the consistency of light cream. Cook over low heat for 8–10 minutes, stirring often. Keep below a boil. Use up to {{quantity:reserve}} additional chicken stock to keep the sauce pourable. Refrigerate any unused additional stock for serving.",
+        "Remove from the heat and stir in {{quantity:vinegar}} white wine vinegar."
+      ]
+    },
+    {
+      "title": "Chill and serve",
+      "items": [
+        "Cut the chicken into 1½-inch pieces and fold into the sauce. Divide among shallow dishes as needed and refrigerate promptly. Chill for at least 4 hours or overnight.",
+        "Take the satsivi out about 25 minutes before serving. The sauce should coat the chicken and slowly settle back when stirred. Loosen with the reserved stock or cool water a splash at a time. Taste and stir in up to {{quantity:finish}} additional white wine vinegar to balance the walnuts.",
+        "Serve cool with {{ingredient:fruit}}, {{ingredient:herb}} and {{quantity:garnish}} finely chopped walnuts."
+      ]
+    }
+  ]
+}
