@@ -102,11 +102,18 @@
           "id": "plain-breadcrumbs"
         },
         {
-          "amount": 1,
+          "amount": 2,
           "unit": "tablespoons",
           "item": "ice water",
-          "prep": "",
+          "prep": "divided, use up to this amount as needed",
           "id": "ice-water"
+        },
+        {
+          "id": "sesame-seeds",
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "raw sesame seeds",
+          "prep": "for coating"
         },
         {
           "amount": 2,
@@ -124,31 +131,31 @@
     "Chop {{ingredient:scallions-including-greens}}.",
     "Measure and stage {{ingredient:garlic}}, {{ingredient:fresh-parsley-leaves}}, {{ingredient:fresh-cilantro-leaves}}, {{ingredient:ground-cumin}}, and {{ingredient:ground-coriander}}.",
     "Measure and stage {{ingredient:kosher-salt}}, {{ingredient:black-pepper}}, {{ingredient:baking-soda}}, {{ingredient:plain-breadcrumbs}}, and {{ingredient:ice-water}}.",
-    "Measure and stage {{ingredient:avocado-oil-for-frying}}."
+    "Divide the measured ice water into two equal portions. Measure and stage {{ingredient:sesame-seeds}} and {{ingredient:avocado-oil-for-frying}}."
   ],
   "stepGroups": [
     {
       "title": "Soak the chickpeas",
       "items": [
-        "Place dried chickpeas in a bowl and cover with 4 inches of cold water. Soak 6–12 hours at room temperature, or overnight in the refrigerator. Drain completely before using. The chickpeas must be raw and soaked, never cooked."
+        "Place {{quantity:dried-chickpeas}} dried chickpeas in a bowl and cover with 4 inches of cold water. Soak 6–12 hours at room temperature, or overnight in the refrigerator. Drain completely before using. The chickpeas must be raw and soaked, never cooked."
       ]
     },
     {
       "title": "Grind the base",
       "items": [
-        "In a food processor with a metal blade, add the chickpeas, onion, and garlic. Pulse until the mixture resembles coarse sand. Do not puree. Small visible chickpea granules are correct."
+        "In a food processor with a metal blade, add the drained chickpeas, {{quantity:yellow-onion}} roughly chopped yellow onion, and {{quantity:garlic}} garlic. Pulse until the mixture resembles coarse sand. Do not puree. Small visible chickpea granules are correct."
       ]
     },
     {
       "title": "Add herbs and seasoning",
       "items": [
-        "Add parsley, cilantro, scallions, cumin, coriander, salt, and black pepper. Pulse until the herbs are finely distributed and the mixture turns evenly green."
+        "Add {{quantity:fresh-parsley-leaves}} packed fresh parsley leaves, {{quantity:fresh-cilantro-leaves}} packed fresh cilantro leaves, {{quantity:scallions-including-greens}} chopped scallions including greens, {{quantity:ground-cumin}} ground cumin, {{quantity:ground-coriander}} ground coriander, {{quantity:kosher-salt}} kosher salt, and {{quantity:black-pepper}} black pepper. Pulse until the herbs are finely distributed and the mixture turns evenly green."
       ]
     },
     {
       "title": "Add binder",
       "items": [
-        "Add the breadcrumbs and baking soda. Pulse briefly just until incorporated."
+        "Add {{quantity:plain-breadcrumbs}} plain breadcrumbs and {{quantity:baking-soda}} baking soda. Pulse briefly just until incorporated."
       ]
     },
     {
@@ -160,7 +167,7 @@
     {
       "title": "Aerate the mixture",
       "items": [
-        "Add 1–2 tablespoons ice water and mix with your hands for about 30–45 seconds. The mixture will loosen slightly and feel lighter. This step helps create a fluffy interior when fried."
+        "Start with half of the {{quantity:ice-water}} ice water. Mix by hand for 30–45 seconds, adding the remaining water a little at a time only if the mixture feels dry or crumbly. Stop adding water as soon as the mixture feels light and holds together when gently pressed."
       ]
     },
     {
@@ -172,7 +179,7 @@
     {
       "title": "Apply sesame crust",
       "items": [
-        "Place sesame seeds on a plate and lightly press both sides of each patty into the seeds so they adhere to the surface."
+        "Spread {{quantity:sesame-seeds}} raw sesame seeds on a plate and lightly press both sides of each patty into the seeds so they adhere to the surface."
       ]
     },
     {
@@ -184,7 +191,7 @@
     {
       "title": "Heat the oil",
       "items": [
-        "In a heavy pot or cast iron skillet, heat avocado oil to 360–370°F."
+        "In a heavy pot or cast iron skillet, heat {{quantity:avocado-oil-for-frying}} avocado oil to 360–370°F."
       ]
     },
     {
