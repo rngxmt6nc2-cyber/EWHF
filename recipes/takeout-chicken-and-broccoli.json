@@ -1,0 +1,202 @@
+{
+  "id": "takeout-chicken-and-broccoli",
+  "title": "Takeout Chicken and Broccoli",
+  "section": "",
+  "sortOrder": 0,
+  "category": "Mains",
+  "displayCategory": "Mains",
+  "cScale": 3,
+  "ldlActive": false,
+  "cScaleSummary": "Approximately 83–90 mg cholesterol per serving, primarily from boneless skinless chicken breast, with smaller contributions from chicken stock and oyster sauce. This falls within C3 (76–150 mg). Rice is not included in the estimate.",
+  "ldlActiveSummary": "Lean chicken, broccoli and unsaturated oils keep saturated fat relatively low, but the dish lacks a substantial source of LDL-lowering soluble fiber. It is not LDL-Active.",
+  "yield": 4,
+  "yieldUnit": "servings",
+  "tags": [],
+  "intro": "This classic Chinese American takeout dish brings together tender, silky slices of chicken breast and bright green broccoli under a glossy, savory brown sauce. Oyster sauce and soy sauce provide the rounded umami character, while garlic, ginger and a gentle warmth from white pepper give the sauce its familiar restaurant flavor. A touch of toasted sesame adds a nutty finish. Unlike more elaborate Chinese American vegetable stir-fries, this version keeps the focus on the contrast between the succulent chicken, crisp-tender broccoli and deeply savory sauce.",
+  "ingredientGroups": [
+    {
+      "title": "Velveted Chicken",
+      "items": [
+        {
+          "id": "chicken-breast",
+          "amount": 1,
+          "unit": "pound",
+          "item": "boneless skinless chicken breast",
+          "prep": "thinly sliced across the grain"
+        },
+        {
+          "id": "marinade-soy-sauce",
+          "amount": 1,
+          "unit": "tablespoon",
+          "item": "light soy sauce",
+          "prep": ""
+        },
+        {
+          "id": "marinade-shaoxing-wine",
+          "amount": 1,
+          "unit": "tablespoon",
+          "item": "Shaoxing wine",
+          "prep": ""
+        },
+        {
+          "id": "marinade-water",
+          "amount": 1,
+          "unit": "tablespoon",
+          "item": "water",
+          "prep": ""
+        },
+        {
+          "id": "marinade-cornstarch",
+          "amount": 2,
+          "unit": "teaspoons",
+          "item": "cornstarch",
+          "prep": ""
+        },
+        {
+          "id": "baking-soda",
+          "amount": 0.25,
+          "unit": "teaspoon",
+          "item": "baking soda",
+          "prep": ""
+        },
+        {
+          "id": "marinade-oil",
+          "amount": 1,
+          "unit": "teaspoon",
+          "item": "neutral oil",
+          "prep": ""
+        }
+      ]
+    },
+    {
+      "title": "Brown Sauce",
+      "items": [
+        {
+          "id": "chicken-stock",
+          "amount": 0.75,
+          "unit": "cup",
+          "item": "low-sodium chicken stock",
+          "prep": "defatted and cooled"
+        },
+        {
+          "id": "oyster-sauce",
+          "amount": 2,
+          "unit": "tablespoons",
+          "item": "oyster sauce",
+          "prep": ""
+        },
+        {
+          "id": "sauce-soy-sauce",
+          "amount": 1,
+          "unit": "tablespoon",
+          "item": "light soy sauce",
+          "prep": ""
+        },
+        {
+          "id": "dark-soy-sauce",
+          "amount": 1,
+          "unit": "teaspoon",
+          "item": "dark soy sauce",
+          "prep": ""
+        },
+        {
+          "id": "sauce-shaoxing-wine",
+          "amount": 1,
+          "unit": "tablespoon",
+          "item": "Shaoxing wine",
+          "prep": ""
+        },
+        {
+          "id": "white-pepper",
+          "amount": 0.25,
+          "unit": "teaspoon",
+          "item": "ground white pepper",
+          "prep": ""
+        },
+        {
+          "id": "sauce-cornstarch",
+          "amount": 1,
+          "unit": "tablespoon",
+          "item": "cornstarch",
+          "prep": ""
+        },
+        {
+          "id": "sesame-oil",
+          "amount": 0.5,
+          "unit": "teaspoon",
+          "item": "toasted sesame oil",
+          "prep": ""
+        }
+      ]
+    },
+    {
+      "title": "Stir-Fry",
+      "items": [
+        {
+          "id": "broccoli",
+          "amount": 1,
+          "unit": "pound",
+          "item": "broccoli florets",
+          "prep": "cut into bite-size pieces"
+        },
+        {
+          "id": "searing-oil",
+          "amount": 1,
+          "unit": "tablespoon",
+          "item": "neutral oil",
+          "prep": ""
+        },
+        {
+          "id": "aromatic-oil",
+          "amount": 1,
+          "unit": "tablespoon",
+          "item": "neutral oil",
+          "prep": ""
+        },
+        {
+          "id": "garlic",
+          "amount": 3,
+          "unit": "cloves",
+          "item": "garlic",
+          "prep": "finely minced"
+        },
+        {
+          "id": "ginger",
+          "amount": 1,
+          "unit": "teaspoon",
+          "item": "fresh ginger",
+          "prep": "finely minced"
+        }
+      ]
+    }
+  ],
+  "miseEnPlace": [
+    "Have {{ingredient:chicken-breast}} ready. Mix with {{ingredient:marinade-soy-sauce}}, {{ingredient:marinade-shaoxing-wine}}, {{ingredient:marinade-water}}, {{ingredient:marinade-cornstarch}} and {{ingredient:baking-soda}} until evenly coated and the liquid is absorbed. Mix in {{ingredient:marinade-oil}} last. Refrigerate for 20–30 minutes.",
+    "Choose soy and oyster sauces without added refined white sugar by checking their labels. If the chicken stock is gelled, warm just enough to liquefy it, then cool. Whisk {{ingredient:chicken-stock}}, {{ingredient:oyster-sauce}}, {{ingredient:sauce-soy-sauce}}, {{ingredient:dark-soy-sauce}}, {{ingredient:sauce-shaoxing-wine}}, {{ingredient:white-pepper}} and {{ingredient:sauce-cornstarch}} until smooth.",
+    "Have {{ingredient:broccoli}}, {{ingredient:garlic}} and {{ingredient:ginger}} ready. Measure {{ingredient:searing-oil}}, {{ingredient:aromatic-oil}} and {{ingredient:sesame-oil}} separately."
+  ],
+  "stepGroups": [
+    {
+      "title": "Blanch the Broccoli",
+      "items": [
+        "Bring a large pot of water to a rolling boil. Add {{ingredient:broccoli}} and blanch for 60–90 seconds, until bright green but still firm. Drain well in a colander and shake off excess water. If increasing the yield, blanch in batches to keep the water boiling."
+      ]
+    },
+    {
+      "title": "Sear the Chicken",
+      "items": [
+        "Heat a large wok or wide skillet over high heat until very hot. Add {{ingredient:searing-oil}} and swirl to coat the pan, dividing the oil between batches if necessary.",
+        "Add the marinated chicken in a single layer, working in batches as needed. Leave undisturbed for 30–45 seconds, then stir-fry for 1–2 minutes until the surface is opaque and lightly golden. Transfer to a clean plate; the chicken will finish cooking in the sauce."
+      ]
+    },
+    {
+      "title": "Build the Sauce and Finish",
+      "items": [
+        "When increasing the yield, complete this stage in batches, dividing the aromatics, oils, sauce, chicken and broccoli proportionally.",
+        "Reduce the heat to medium-high. Add {{ingredient:aromatic-oil}}, {{ingredient:garlic}} and {{ingredient:ginger}}. Stir-fry for 10–15 seconds, just until fragrant and before the garlic browns.",
+        "Whisk the prepared brown sauce again to redistribute the cornstarch. Pour it into the wok, stir and bring to a bubbling simmer. Return the chicken and its juices along with the blanched broccoli. Toss for 1–2 minutes until the glossy sauce coats the ingredients, the broccoli is crisp-tender and the chicken reaches 165°F.",
+        "Remove from the heat, toss with {{ingredient:sesame-oil}} and serve immediately."
+      ]
+    }
+  ]
+}
