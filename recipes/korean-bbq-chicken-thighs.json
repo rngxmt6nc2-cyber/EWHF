@@ -1,0 +1,174 @@
+{
+  "id": "korean-bbq-chicken-thighs",
+  "title": "Korean BBQ Chicken Thighs",
+  "section": "",
+  "sortOrder": 0,
+  "category": "Mains",
+  "displayCategory": "Mains",
+  "cScale": 4,
+  "ldlActive": false,
+  "cScaleSummary": "Each serving contains about 222 mg of cholesterol from 8 ounces of raw boneless, skinless chicken thighs. This falls in C4 (151–300 mg).",
+  "ldlActiveSummary": "Chicken thighs make up most of each serving. The small amounts of Asian pear, scallions and sesame seeds contribute little fiber, so this dish does not qualify as LDL-Active.",
+  "yield": 2,
+  "yieldUnit": "servings",
+  "tags": [],
+  "intro": "Dak bulgogi is the chicken counterpart to Korean beef bulgogi. In this spicy version, gochujang gives the thighs a deep red color and a rich, savory heat. Asian pear and honey lend a soft sweetness, with a little tang from rice vinegar. The edges are dark and caramelized, while the meat inside stays juicy. Garlic and ginger come through first, followed by the lingering warmth of gochugaru. Fresh scallions and toasted sesame seeds give each bite a little crunch and a nutty finish.",
+  "ingredientGroups": [
+    {
+      "title": "Marinade and Glaze",
+      "items": [
+        {
+          "id": "gochujang",
+          "amount": 1.5,
+          "unit": "tablespoons",
+          "item": "gochujang",
+          "prep": ""
+        },
+        {
+          "id": "soy-sauce",
+          "amount": 1,
+          "unit": "tablespoon",
+          "item": "soy sauce",
+          "prep": ""
+        },
+        {
+          "id": "gochugaru",
+          "amount": 1.5,
+          "unit": "teaspoons",
+          "item": "gochugaru",
+          "prep": ""
+        },
+        {
+          "id": "honey",
+          "amount": 1.5,
+          "unit": "teaspoons",
+          "item": "honey",
+          "prep": ""
+        },
+        {
+          "id": "sesame-oil",
+          "amount": 1.5,
+          "unit": "teaspoons",
+          "item": "toasted sesame oil",
+          "prep": ""
+        },
+        {
+          "id": "rice-vinegar",
+          "amount": 1.5,
+          "unit": "teaspoons",
+          "item": "unseasoned rice vinegar",
+          "prep": ""
+        },
+        {
+          "id": "asian-pear",
+          "amount": 8,
+          "unit": "teaspoons",
+          "item": "Asian pear",
+          "prep": "peeled and finely grated with its juice"
+        },
+        {
+          "id": "garlic",
+          "amount": 3,
+          "unit": "cloves",
+          "item": "garlic",
+          "prep": "finely grated"
+        },
+        {
+          "id": "ginger",
+          "amount": 1.5,
+          "unit": "teaspoons",
+          "item": "fresh ginger",
+          "prep": "finely grated"
+        },
+        {
+          "id": "marinade-scallion",
+          "amount": 1,
+          "unit": "",
+          "item": "scallion",
+          "prep": "finely minced"
+        },
+        {
+          "id": "black-pepper",
+          "amount": 0.25,
+          "unit": "teaspoon",
+          "item": "freshly ground black pepper",
+          "prep": ""
+        }
+      ]
+    },
+    {
+      "title": "Chicken",
+      "items": [
+        {
+          "id": "chicken-thighs",
+          "amount": 1,
+          "unit": "pound",
+          "item": "boneless skinless chicken thighs",
+          "prep": ""
+        },
+        {
+          "id": "avocado-oil",
+          "amount": 1.5,
+          "unit": "teaspoons",
+          "item": "avocado oil",
+          "prep": ""
+        }
+      ]
+    },
+    {
+      "title": "Finish",
+      "items": [
+        {
+          "id": "finishing-scallion",
+          "amount": 1,
+          "unit": "",
+          "item": "scallion",
+          "prep": "thinly sliced on the bias"
+        },
+        {
+          "id": "sesame-seeds",
+          "amount": 1,
+          "unit": "teaspoon",
+          "item": "toasted sesame seeds",
+          "prep": ""
+        }
+      ]
+    }
+  ],
+  "miseEnPlace": [
+    "Choose gochujang and soy sauce without added refined sugar. Measure {{ingredient:gochujang}}, {{ingredient:soy-sauce}}, {{ingredient:gochugaru}}, {{ingredient:honey}}, {{ingredient:sesame-oil}}, {{ingredient:rice-vinegar}} and {{ingredient:black-pepper}}.",
+    "Grate the pear directly into a bowl so you catch the juice. Measure {{ingredient:asian-pear}}. Have {{ingredient:garlic}}, {{ingredient:ginger}} and {{ingredient:marinade-scallion}} ready.",
+    "Trim excess fat and tough connective tissue from {{ingredient:chicken-thighs}}. Unfold each thigh and gently pound only the thickest parts to even out the thickness."
+  ],
+  "stepGroups": [
+    {
+      "title": "Marinate the Chicken",
+      "items": [
+        "Whisk {{ingredient:gochujang}} with {{ingredient:soy-sauce}}, {{ingredient:honey}}, {{ingredient:rice-vinegar}} and {{ingredient:sesame-oil}} until smooth. Stir in {{ingredient:asian-pear}}, {{ingredient:garlic}}, {{ingredient:ginger}}, {{ingredient:marinade-scallion}}, {{ingredient:gochugaru}} and {{ingredient:black-pepper}}.",
+        "Before adding the chicken, transfer 1 tablespoon of marinade per serving to a clean container. Cover and refrigerate this glaze separately.",
+        "Coat {{ingredient:chicken-thighs}} with the remaining marinade. Cover and refrigerate for 4 hours."
+      ]
+    },
+    {
+      "title": "Prepare the Hestan Grill",
+      "items": [
+        "Toward the end of the marinating time, preheat the Hestan to 425°F with the lid closed. Set up a medium-high direct heat zone and leave the burners under the indirect zone off. Clean the grates.",
+        "Set aside {{ingredient:finishing-scallion}} and {{ingredient:sesame-seeds}} for serving. Lift the thighs from the marinade, letting the excess drip off. Scrape away thick clumps of pear and garlic. Discard the used marinade and lightly coat the thighs with {{ingredient:avocado-oil}}."
+      ]
+    },
+    {
+      "title": "Grill and Glaze",
+      "items": [
+        "Lay the thighs smooth side down over direct heat, leaving space between pieces. Work in batches if needed, keeping the indirect zone free. Check the edges after 2 minutes. Turn when the chicken releases easily and is well browned, about 3–4 minutes. Grill the second side for 2–3 minutes. Move pieces to indirect heat sooner if the coating begins to blacken.",
+        "Transfer the thighs to indirect heat and close the lid. When the thickest part of each thigh reaches 165°F, use a clean brush to spread the reserved glaze thinly over both sides. Divide the glaze among batches as needed.",
+        "Close the lid and cook until the glaze is tacky and the thickest part of each thigh registers 175–180°F, usually another 2–4 minutes. Check each piece separately and transfer to a clean platter as it finishes."
+      ]
+    },
+    {
+      "title": "Rest and Serve",
+      "items": [
+        "Rest for 5 minutes. Slice across the grain into ¾-inch strips and spoon the resting juices over the chicken. Scatter {{ingredient:finishing-scallion}} and {{ingredient:sesame-seeds}} over the top."
+      ]
+    }
+  ]
+}
