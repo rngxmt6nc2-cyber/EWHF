@@ -73,17 +73,17 @@
         },
         {
           "id": "green-pepper",
-          "amount": 8,
-          "unit": "oz",
+          "amount": 1.5,
+          "unit": "cups",
           "item": "green bell pepper",
-          "prep": "trimmed weight, finely diced"
+          "prep": "finely diced, measured after dicing"
         },
         {
           "id": "celery",
-          "amount": 6,
-          "unit": "oz",
+          "amount": 1.6666666666666667,
+          "unit": "cups",
           "item": "celery",
-          "prep": "trimmed weight, finely diced"
+          "prep": "finely diced, measured after dicing"
         },
         {
           "id": "garlic",
