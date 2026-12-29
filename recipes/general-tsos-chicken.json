@@ -1,0 +1,305 @@
+{
+  "id": "general-tsos-chicken",
+  "title": "General Tso's Chicken",
+  "section": "",
+  "sortOrder": 0,
+  "category": "Mains",
+  "displayCategory": "Mains",
+  "cScale": 3,
+  "ldlActive": false,
+  "cScaleSummary": "One pound of boneless, skinless chicken thighs contributes about 444 mg of cholesterol. The stock adds a trace and the egg white contributes none. At about 112 mg per serving, this falls within C3 (76–150 mg).",
+  "ldlActiveSummary": "Broccoli adds fiber, but the white rice and starch coating account for most of the carbohydrate. The dish provides too little soluble fiber to qualify as LDL-Active.",
+  "yield": 4,
+  "yieldUnit": "servings",
+  "tags": [],
+  "intro": "General Tso’s chicken is a Chinese American takeout classic with a glossy mahogany glaze and a lively balance of sweetness, tang and heat. The crisp, craggy crust gives way to juicy thigh meat. Black vinegar brings a mellow depth to the sharper bite of rice vinegar, and dried red chiles leave a slow warmth behind the garlic and ginger. A faint hint of bitter mandarin peel rounds out the sweetness. Bright green broccoli and fragrant jasmine rice complete the plate.",
+  "ingredientGroups": [
+    {
+      "title": "Chicken and Marinade",
+      "items": [
+        {
+          "id": "chicken",
+          "amount": 1,
+          "unit": "pound",
+          "item": "boneless, skinless chicken thighs",
+          "prep": ""
+        },
+        {
+          "id": "marinade-soy",
+          "amount": 1,
+          "unit": "tablespoon",
+          "item": "light soy sauce",
+          "prep": ""
+        },
+        {
+          "id": "marinade-wine",
+          "amount": 1,
+          "unit": "tablespoon",
+          "item": "Shaoxing wine",
+          "prep": ""
+        },
+        {
+          "id": "egg-white",
+          "amount": 1,
+          "unit": "",
+          "item": "large egg white",
+          "prep": ""
+        },
+        {
+          "id": "pepper",
+          "amount": 0.25,
+          "unit": "teaspoon",
+          "item": "ground white pepper",
+          "prep": ""
+        },
+        {
+          "id": "marinade-starch",
+          "amount": 1,
+          "unit": "tablespoon",
+          "item": "cornstarch",
+          "prep": ""
+        }
+      ]
+    },
+    {
+      "title": "Crispy Coating",
+      "items": [
+        {
+          "id": "potato-starch",
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "potato starch",
+          "prep": ""
+        },
+        {
+          "id": "coating-starch",
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "cornstarch",
+          "prep": ""
+        },
+        {
+          "id": "flour",
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "all-purpose flour",
+          "prep": ""
+        },
+        {
+          "id": "baking-powder",
+          "amount": 0.5,
+          "unit": "teaspoon",
+          "item": "baking powder",
+          "prep": ""
+        },
+        {
+          "id": "salt",
+          "amount": 0.25,
+          "unit": "teaspoon",
+          "item": "kosher salt",
+          "prep": ""
+        },
+        {
+          "id": "cold-water",
+          "amount": 2,
+          "unit": "tablespoon",
+          "item": "cold water",
+          "prep": ""
+        }
+      ]
+    },
+    {
+      "title": "General Tso's Sauce",
+      "items": [
+        {
+          "id": "stock",
+          "amount": 3,
+          "unit": "tablespoon",
+          "item": "unsalted chicken stock",
+          "prep": ""
+        },
+        {
+          "id": "sauce-soy",
+          "amount": 2,
+          "unit": "tablespoon",
+          "item": "light soy sauce",
+          "prep": ""
+        },
+        {
+          "id": "dark-soy",
+          "amount": 1,
+          "unit": "teaspoon",
+          "item": "dark soy sauce",
+          "prep": ""
+        },
+        {
+          "id": "agave",
+          "amount": 2,
+          "unit": "tablespoon",
+          "item": "light agave nectar",
+          "prep": ""
+        },
+        {
+          "id": "black-vinegar",
+          "amount": 1,
+          "unit": "tablespoon",
+          "item": "Chinkiang black vinegar",
+          "prep": ""
+        },
+        {
+          "id": "rice-vinegar",
+          "amount": 2,
+          "unit": "teaspoon",
+          "item": "unseasoned rice vinegar",
+          "prep": ""
+        },
+        {
+          "id": "sauce-wine",
+          "amount": 1,
+          "unit": "tablespoon",
+          "item": "Shaoxing wine",
+          "prep": ""
+        },
+        {
+          "id": "sesame-oil",
+          "amount": 1,
+          "unit": "teaspoon",
+          "item": "toasted sesame oil",
+          "prep": ""
+        },
+        {
+          "id": "sauce-starch",
+          "amount": 2,
+          "unit": "teaspoon",
+          "item": "cornstarch",
+          "prep": ""
+        }
+      ]
+    },
+    {
+      "title": "Aromatics",
+      "items": [
+        {
+          "id": "peel",
+          "amount": 1,
+          "unit": "strip",
+          "item": "unsweetened dried mandarin peel",
+          "prep": "about 2 inches long and ½ inch wide"
+        },
+        {
+          "id": "warm-water",
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "warm water",
+          "prep": ""
+        },
+        {
+          "id": "wok-oil",
+          "amount": 1,
+          "unit": "tablespoon",
+          "item": "peanut oil",
+          "prep": ""
+        },
+        {
+          "id": "chiles",
+          "amount": 8,
+          "unit": "",
+          "item": "dried Chinese red chiles",
+          "prep": ""
+        },
+        {
+          "id": "garlic",
+          "amount": 4,
+          "unit": "clove",
+          "item": "garlic",
+          "prep": "finely minced"
+        },
+        {
+          "id": "ginger",
+          "amount": 2,
+          "unit": "teaspoon",
+          "item": "fresh ginger",
+          "prep": "finely minced"
+        },
+        {
+          "id": "scallions",
+          "amount": 3,
+          "unit": "",
+          "item": "scallions",
+          "prep": ""
+        }
+      ]
+    },
+    {
+      "title": "Frying and Serving",
+      "items": [
+        {
+          "id": "frying-oil",
+          "amount": 1.5,
+          "unit": "quart",
+          "item": "peanut oil",
+          "prep": "for deep-frying"
+        },
+        {
+          "id": "broccoli",
+          "amount": 8,
+          "unit": "ounce",
+          "item": "broccoli florets",
+          "prep": "cut into bite-size pieces"
+        },
+        {
+          "id": "rice",
+          "amount": 3,
+          "unit": "cup",
+          "item": "cooked jasmine rice",
+          "prep": "hot"
+        }
+      ]
+    }
+  ],
+  "miseEnPlace": [
+    "Cover {{ingredient:peel}} with {{ingredient:warm-water}} in a small cup. Soak for 15–20 minutes until pliable. Drain, scrape away the soft white pith, pat dry and slice into very fine slivers.",
+    "Choose soy sauces and vinegars without added refined sugar. Trim excess fat from {{ingredient:chicken}} and cut into 1¼-inch pieces. For a partial egg white, beat it lightly before measuring the fraction needed. Whisk {{ingredient:marinade-soy}}, {{ingredient:marinade-wine}}, {{ingredient:egg-white}} and {{ingredient:pepper}} until loose. Massage the marinade into the chicken, then mix in {{ingredient:marinade-starch}}. Cover and refrigerate for 20 minutes.",
+    "Whisk {{ingredient:stock}}, {{ingredient:sauce-soy}}, {{ingredient:dark-soy}}, {{ingredient:agave}}, {{ingredient:black-vinegar}}, {{ingredient:rice-vinegar}}, {{ingredient:sauce-wine}}, {{ingredient:sesame-oil}} and {{ingredient:sauce-starch}} until smooth.",
+    "Break {{ingredient:chiles}} in half, keeping the seeds. Thinly slice {{ingredient:scallions}}, separating whites and greens. Have {{ingredient:garlic}}, {{ingredient:ginger}}, {{ingredient:wok-oil}} and {{ingredient:broccoli}} ready. Keep {{ingredient:rice}} hot.",
+    "Whisk {{ingredient:potato-starch}}, {{ingredient:coating-starch}}, {{ingredient:flour}}, {{ingredient:baking-powder}} and {{ingredient:salt}} in a shallow dish. Drizzle in {{ingredient:cold-water}} while tossing with your fingertips to form small, irregular flakes among the dry crumbs.",
+    "Set separate wire racks over rimmed pans for raw and cooked chicken. Use separate tongs for each."
+  ],
+  "stepGroups": [
+    {
+      "title": "Coat the Chicken",
+      "items": [
+        "Lift the chicken from the marinade, let excess drip off and press the coating onto each piece. Rest on the raw chicken rack for 5 minutes so the crust adheres. Discard the leftover marinade and dredge."
+      ]
+    },
+    {
+      "title": "First Fry",
+      "items": [
+        "Pour {{ingredient:frying-oil}} into a cold, heavy Dutch oven, stopping at a depth of about 2 inches or halfway up the pot, whichever comes first. When scaling, keep the oil depth constant and adjust the number of batches. Heat to 325°F.",
+        "Lower the pieces into the oil in small, uncrowded batches. Separate them gently once the crust sets. Fry until pale gold, about 3–4 minutes, checking that the thickest pieces reach 165°F at the center. Return the oil to 325°F between batches.",
+        "Drain on the clean rack in a single layer. Let each batch rest for at least 5 minutes before frying again."
+      ]
+    },
+    {
+      "title": "Steam the Broccoli",
+      "items": [
+        "Steam the broccoli until bright green and crisp-tender, about 3 minutes. Drain thoroughly and arrange around the edge of a platter so excess moisture stays away from the crust."
+      ]
+    },
+    {
+      "title": "Crisp the Chicken",
+      "items": [
+        "Raise the oil temperature to 375°F. Starting with the first batch, fry again for 45–75 seconds until golden and crisp. Allow the oil to return to temperature between batches. Drain on the clean rack, uncovered. Turn off the heat under the frying pot."
+      ]
+    },
+    {
+      "title": "Glaze and Serve",
+      "items": [
+        "For larger quantities, glaze in batches that toss freely in the wok. Divide the wok oil, aromatics and sauce proportionally, whisking the sauce before each pour.",
+        "Heat the reserved wok oil over medium-high heat. Stir-fry the dried chiles and seeds until fragrant and slightly darkened, about 15 seconds. Add the mandarin slivers, garlic, ginger and scallion whites. Stir for 15–20 seconds, just until fragrant.",
+        "Whisk the sauce to lift the settled starch, then pour it into the wok. Stir continuously until bubbling and glossy. As soon as a spatula drawn through the glaze leaves a trail that closes slowly, turn off the heat.",
+        "Add the crisp chicken and toss for 15–20 seconds, just until evenly coated. Transfer to the center of the platter, scatter the scallion greens over the chicken and serve immediately with the rice."
+      ]
+    }
+  ]
+}
