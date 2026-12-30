@@ -1,0 +1,229 @@
+{
+  "id": "shrimp-pad-thai",
+  "title": "Shrimp Pad Thai",
+  "section": "",
+  "sortOrder": 0,
+  "category": "Pasta & Noodles",
+  "displayCategory": "Pasta & Noodles",
+  "cScale": 4,
+  "ldlActive": false,
+  "cScaleSummary": "The raw shrimp contribute about 365 mg of cholesterol and the eggs about 372 mg. Dried shrimp add roughly 40–60 mg, depending on the product. The total is about 195–200 mg per serving, within C4 (151–300 mg).",
+  "ldlActiveSummary": "Tofu and cashews provide unsaturated fat, but refined rice noodles form the base. The sprouts, chives and other vegetables contribute too little soluble fiber per serving to qualify as LDL-Active.",
+  "yield": 4,
+  "yieldUnit": "servings",
+  "tags": [],
+  "intro": "In this version of the Thai street food classic, plump shrimp share the plate with golden cubes of tofu and ribbons of rice noodles. The noodles have a gentle chew and a glossy amber sheen. Tart tamarind, mellow palm sugar and savory fish sauce give the dish its familiar sweet-sour balance. Tiny pieces of preserved radish add a salty crunch, while garlic chives and lime brighten each bite. Roasted cashews bring a buttery finish that softens the lingering heat of Thai chiles.",
+  "ingredientGroups": [
+    {
+      "title": "Noodles and Tofu",
+      "items": [
+        {
+          "id": "noodles",
+          "amount": 6,
+          "unit": "ounce",
+          "item": "dried flat rice noodles",
+          "prep": "3–5 mm wide"
+        },
+        {
+          "id": "soaking-water",
+          "amount": 6,
+          "unit": "cup",
+          "item": "room-temperature water",
+          "prep": ""
+        },
+        {
+          "id": "tofu",
+          "amount": 4,
+          "unit": "ounce",
+          "item": "extra-firm tofu",
+          "prep": "drained"
+        }
+      ]
+    },
+    {
+      "title": "Tamarind Sauce",
+      "items": [
+        {
+          "id": "tamarind",
+          "amount": 3,
+          "unit": "tablespoon",
+          "item": "unsweetened Thai tamarind pulp paste",
+          "prep": "pourable, regular strength"
+        },
+        {
+          "id": "fish-sauce",
+          "amount": 2,
+          "unit": "tablespoon",
+          "item": "fish sauce",
+          "prep": "without added sugar"
+        },
+        {
+          "id": "palm-sugar",
+          "amount": 2,
+          "unit": "tablespoon",
+          "item": "pure palm sugar",
+          "prep": "finely grated"
+        },
+        {
+          "id": "sauce-water",
+          "amount": 2,
+          "unit": "tablespoon",
+          "item": "water",
+          "prep": ""
+        },
+        {
+          "id": "sauce-chile",
+          "amount": 0.5,
+          "unit": "teaspoon",
+          "item": "Thai chile flakes",
+          "prep": ""
+        }
+      ]
+    },
+    {
+      "title": "Wok Ingredients",
+      "items": [
+        {
+          "id": "shrimp",
+          "amount": 8,
+          "unit": "ounce",
+          "item": "large raw shrimp",
+          "prep": "peeled and deveined"
+        },
+        {
+          "id": "eggs",
+          "amount": 2,
+          "unit": "",
+          "item": "large eggs",
+          "prep": ""
+        },
+        {
+          "id": "radish",
+          "amount": 1,
+          "unit": "tablespoon",
+          "item": "salt-preserved Thai radish",
+          "prep": "unsweetened, finely chopped"
+        },
+        {
+          "id": "shallot",
+          "amount": 1,
+          "unit": "",
+          "item": "medium shallot",
+          "prep": "finely minced"
+        },
+        {
+          "id": "dried-shrimp",
+          "amount": 1,
+          "unit": "tablespoon",
+          "item": "dried shrimp",
+          "prep": "finely chopped"
+        },
+        {
+          "id": "garlic",
+          "amount": 3,
+          "unit": "clove",
+          "item": "garlic",
+          "prep": "minced"
+        },
+        {
+          "id": "sprouts",
+          "amount": 1,
+          "unit": "cup",
+          "item": "fresh mung bean sprouts",
+          "prep": "rinsed and drained"
+        },
+        {
+          "id": "chives",
+          "amount": 4,
+          "unit": "",
+          "item": "garlic chives",
+          "prep": "cut into 1½-inch lengths"
+        },
+        {
+          "id": "oil",
+          "amount": 3,
+          "unit": "tablespoon",
+          "item": "peanut oil",
+          "prep": ""
+        },
+        {
+          "id": "noodle-water",
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "hot water",
+          "prep": ""
+        }
+      ]
+    },
+    {
+      "title": "Cashews and Garnishes",
+      "items": [
+        {
+          "id": "cashews",
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "unsalted roasted cashews",
+          "prep": ""
+        },
+        {
+          "id": "lime",
+          "amount": 1,
+          "unit": "",
+          "item": "lime",
+          "prep": "cut into wedges"
+        },
+        {
+          "id": "finish-chile",
+          "amount": 0.5,
+          "unit": "teaspoon",
+          "item": "Thai chile flakes",
+          "prep": ""
+        }
+      ]
+    }
+  ],
+  "miseEnPlace": [
+    "Soak {{ingredient:noodles}} in {{ingredient:soaking-water}} until a strand bends around a finger without cracking but still feels firm at the center. Start checking at 30 minutes. Thicker noodles may take an hour. Drain well.",
+    "While the noodles soak, wrap {{ingredient:tofu}} in a clean towel and weight it with a skillet for 15 minutes. Cut into ½-inch cubes and pat dry.",
+    "Whisk {{ingredient:tamarind}}, {{ingredient:fish-sauce}}, {{ingredient:palm-sugar}}, {{ingredient:sauce-water}} and {{ingredient:sauce-chile}} in a small saucepan. Use ordinary Thai tamarind paste here. Double-strength concentrate would overwhelm the sauce.",
+    "Briefly rinse {{ingredient:radish}} in a fine sieve, squeeze dry and set beside {{ingredient:shallot}} and {{ingredient:dried-shrimp}}. Keep {{ingredient:garlic}} separate.",
+    "Have {{ingredient:sprouts}}, {{ingredient:chives}}, {{ingredient:oil}}, {{ingredient:noodle-water}}, {{ingredient:lime}} and {{ingredient:finish-chile}} ready. Lightly beat {{ingredient:eggs}}. Pat {{ingredient:shrimp}} dry and refrigerate until needed."
+  ],
+  "stepGroups": [
+    {
+      "title": "Prepare the Sauce and Cashews",
+      "items": [
+        "Warm the sauce over low heat, stirring just until the palm sugar dissolves. Remove from the heat before the sauce reduces.",
+        "Warm {{ingredient:cashews}} in a dry wok over medium heat, stirring until fragrant, about 1 minute. Let cool briefly, then crush to a mixture of fine crumbs and small pieces. Reserve half for the plates."
+      ]
+    },
+    {
+      "title": "Divide the Ingredients",
+      "items": [
+        "For a 14-inch wok, divide the recipe into batches of no more than two servings each. Portion the noodles, sauce, beaten eggs, oil and remaining wok ingredients evenly among batches. Divide the cashews for the wok the same way. Keep the shrimp for later batches chilled. Cook and serve each batch before starting the next. Wipe the wok clean between batches."
+      ]
+    },
+    {
+      "title": "Brown the Tofu and Sear the Shrimp",
+      "items": [
+        "Heat the wok over medium-high heat. Add half the batch’s oil and swirl. Add the tofu in a single layer. Leave undisturbed until it releases easily, about 2 minutes. Turn and cook until golden on several sides, about 2 minutes more. Transfer to a clean plate.",
+        "Leave the oil in the wok. Add the shrimp in a single layer and sear for about 30–45 seconds per side until the edges are opaque but the centers are still translucent. Transfer to a separate plate reserved for the partially cooked shrimp."
+      ]
+    },
+    {
+      "title": "Cook the Noodles",
+      "items": [
+        "Add half the remaining oil for this batch. Stir-fry the shallot, dried shrimp and radish for 30–45 seconds. Add the garlic and stir for 10 seconds.",
+        "Add the noodles and sauce. Lift and fold with tongs over medium-high heat for 2–3 minutes. If the wok dries before the noodles lose their firm white core, add the reserved hot water a splash at a time, tossing until absorbed. Stop when the strands are supple and chewy with no sauce pooling underneath."
+      ]
+    },
+    {
+      "title": "Finish and Serve",
+      "items": [
+        "Push the noodles to one side. Add the last of the batch’s oil to the bare surface and pour in the egg. Let set for 15 seconds, then break into soft curds and fold through the noodles until the egg is set.",
+        "Add the sprouts and toss over high heat until thoroughly cooked and steaming throughout, about 1–2 minutes. Return the shrimp and toss until firm and opaque through the center, about 30–60 seconds. Fold in the tofu, garlic chives and the cashews for this batch. Toss just long enough to heat the tofu.",
+        "Plate immediately. Finish each portion with its share of the reserved cashews, chile flakes and lime wedges."
+      ]
+    }
+  ]
+}
