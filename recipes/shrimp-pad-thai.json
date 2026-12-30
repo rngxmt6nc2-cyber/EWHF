@@ -12,7 +12,7 @@
   "yield": 4,
   "yieldUnit": "servings",
   "tags": [],
-  "intro": "In this version of the Thai street food classic, plump shrimp share the plate with golden cubes of tofu and ribbons of rice noodles. The noodles have a gentle chew and a glossy amber sheen. Tart tamarind, mellow palm sugar and savory fish sauce give the dish its familiar sweet-sour balance. Tiny pieces of preserved radish add a salty crunch, while garlic chives and lime brighten each bite. Roasted cashews bring a buttery finish that softens the lingering heat of Thai chiles.",
+  "intro": "In this version of the Thai street food classic, plump shrimp share the plate with golden cubes of tofu and ribbons of rice noodles. The noodles have a gentle chew and a glossy amber sheen. Tart tamarind, light agave nectar and savory fish sauce give the dish its familiar sweet-sour balance. Tiny pieces of preserved radish add a salty crunch, while garlic chives and lime brighten each bite. Roasted cashews bring a buttery finish that softens the lingering heat of Thai chiles.",
   "ingredientGroups": [
     {
       "title": "Noodles and Tofu",
@@ -58,11 +58,11 @@
           "prep": "without added sugar"
         },
         {
-          "id": "palm-sugar",
-          "amount": 2,
+          "id": "light-agave",
+          "amount": 1.5,
           "unit": "tablespoon",
-          "item": "pure palm sugar",
-          "prep": "finely grated"
+          "item": "light agave nectar",
+          "prep": ""
         },
         {
           "id": "sauce-water",
@@ -185,15 +185,14 @@
   "miseEnPlace": [
     "Soak {{ingredient:noodles}} in {{ingredient:soaking-water}} until a strand bends around a finger without cracking but still feels firm at the center. Start checking at 30 minutes. Thicker noodles may take an hour. Drain well.",
     "While the noodles soak, wrap {{ingredient:tofu}} in a clean towel and weight it with a skillet for 15 minutes. Cut into ½-inch cubes and pat dry.",
-    "Whisk {{ingredient:tamarind}}, {{ingredient:fish-sauce}}, {{ingredient:palm-sugar}}, {{ingredient:sauce-water}} and {{ingredient:sauce-chile}} in a small saucepan. Use ordinary Thai tamarind paste here. Double-strength concentrate would overwhelm the sauce.",
+    "Whisk {{ingredient:tamarind}}, {{ingredient:fish-sauce}}, {{ingredient:light-agave}}, {{ingredient:sauce-water}} and {{ingredient:sauce-chile}} in a small bowl until smooth. Use ordinary Thai tamarind paste here. Double-strength concentrate would overwhelm the sauce.",
     "Briefly rinse {{ingredient:radish}} in a fine sieve, squeeze dry and set beside {{ingredient:shallot}} and {{ingredient:dried-shrimp}}. Keep {{ingredient:garlic}} separate.",
     "Have {{ingredient:sprouts}}, {{ingredient:chives}}, {{ingredient:oil}}, {{ingredient:noodle-water}}, {{ingredient:lime}} and {{ingredient:finish-chile}} ready. Lightly beat {{ingredient:eggs}}. Pat {{ingredient:shrimp}} dry and refrigerate until needed."
   ],
   "stepGroups": [
     {
-      "title": "Prepare the Sauce and Cashews",
+      "title": "Toast and Crush the Cashews",
       "items": [
-        "Warm the sauce over low heat, stirring just until the palm sugar dissolves. Remove from the heat before the sauce reduces.",
         "Warm {{ingredient:cashews}} in a dry wok over medium heat, stirring until fragrant, about 1 minute. Let cool briefly, then crush to a mixture of fine crumbs and small pieces. Reserve half for the plates."
       ]
     },
