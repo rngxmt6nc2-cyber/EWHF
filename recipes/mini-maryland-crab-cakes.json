@@ -1,0 +1,140 @@
+{
+  "id": "mini-maryland-crab-cakes",
+  "title": "Mini Maryland Crab Cakes",
+  "section": "",
+  "sortOrder": 0,
+  "category": "Small Plates",
+  "displayCategory": "Small Plates",
+  "cScale": 1,
+  "ldlActive": false,
+  "cScaleSummary": "One miniature cake with its share of rémoulade provides about 21 mg of cholesterol (C1). The estimate uses 80 mg per 3 ounces of crab and 5 mg per tablespoon of mayonnaise. The egg in the mix adds little. Two cakes with sauce provide about 42 mg (C2).",
+  "ldlActiveSummary": "Crab and mayonnaise provide very little fiber. The small amounts of parsley and lemon contribute flavor but little soluble fiber.",
+  "yield": 48,
+  "yieldUnit": "mini crab cakes",
+  "tags": [],
+  "intro": "Sweet lumps of crab are the centerpiece of this bite-sized version of a Chesapeake Bay classic. A thin golden crust gives way to a tender center flecked with parsley and lemon zest. Old Bay brings gentle warmth, and the lemon-Dijon rémoulade adds a sharp, creamy finish.",
+  "ingredientGroups": [
+    {
+      "title": "Crab Cakes",
+      "items": [
+        {
+          "id": "crab",
+          "amount": 2,
+          "unit": "pounds",
+          "item": "refrigerated cooked lump crabmeat",
+          "prep": "drained and checked for shell and cartilage"
+        },
+        {
+          "id": "mix",
+          "amount": 2,
+          "unit": "packets",
+          "item": "Old Bay Classic Crab Cake Seasoning Mix",
+          "prep": "1.24 ounces each"
+        },
+        {
+          "id": "cake-mayo",
+          "amount": 1,
+          "unit": "cup",
+          "item": "mayonnaise",
+          "prep": ""
+        },
+        {
+          "id": "cake-parsley",
+          "amount": 2,
+          "unit": "tablespoons",
+          "item": "fresh flat-leaf parsley",
+          "prep": "finely chopped"
+        },
+        {
+          "id": "zest",
+          "amount": 2,
+          "unit": "teaspoons",
+          "item": "lemon zest",
+          "prep": "finely grated"
+        }
+      ]
+    },
+    {
+      "title": "Lemon-Dijon Rémoulade",
+      "items": [
+        {
+          "id": "sauce-mayo",
+          "amount": 1,
+          "unit": "cup",
+          "item": "mayonnaise",
+          "prep": ""
+        },
+        {
+          "id": "juice",
+          "amount": 2,
+          "unit": "tablespoons",
+          "item": "fresh lemon juice",
+          "prep": ""
+        },
+        {
+          "id": "dijon",
+          "amount": 2,
+          "unit": "teaspoons",
+          "item": "Dijon mustard",
+          "prep": ""
+        },
+        {
+          "id": "sauce-parsley",
+          "amount": 2,
+          "unit": "tablespoons",
+          "item": "fresh flat-leaf parsley",
+          "prep": "finely chopped"
+        },
+        {
+          "id": "pepper",
+          "amount": 0.25,
+          "unit": "teaspoon",
+          "item": "black pepper",
+          "prep": "freshly ground"
+        }
+      ]
+    },
+    {
+      "title": "For Baking",
+      "items": [
+        {
+          "id": "oil",
+          "amount": 2,
+          "unit": "tablespoons",
+          "item": "neutral oil",
+          "prep": ""
+        }
+      ]
+    }
+  ],
+  "miseEnPlace": [
+    "Choose the crab cake mix that includes breadcrumbs. Use versions of the mix, mayonnaise and mustard without added sugar or dextrose. For a partial packet, stir the dry contents thoroughly before measuring by weight.",
+    "Have a wide mixing bowl, flexible spatula, rimmed sheet pans, parchment rated for 425°F, pastry brush and instant-read thermometer ready. Allow about 35 minutes to prepare the cakes and sauce, plus an overnight chill.",
+    "Keep {{ingredient:crab}} cold. Zest the lemons before juicing them. Measure {{ingredient:zest}} and {{ingredient:juice}} separately."
+  ],
+  "stepGroups": [
+    {
+      "title": "Shape and Chill",
+      "items": [
+        "Pat {{ingredient:crab}} gently with paper towels to remove surface moisture. Leave the large pieces intact.",
+        "In the wide bowl, stir {{ingredient:mix}} into {{ingredient:cake-mayo}} with {{ingredient:cake-parsley}} and {{ingredient:zest}}. Fold in the crab with the spatula, lifting from the bottom just until evenly coated. Let the crumbs absorb moisture for 5 minutes in the refrigerator.",
+        "Divide the mixture evenly for the selected yield, about 26 grams or 2 tablespoons per cake. Shape into rounds about 1½ inches across and ¾ inch thick. Press just enough to close cracks around the edges. Arrange on parchment, cover and refrigerate overnight at 40°F or below."
+      ]
+    },
+    {
+      "title": "Make the Lemon-Dijon Rémoulade",
+      "items": [
+        "Whisk {{ingredient:sauce-mayo}}, {{ingredient:juice}} and {{ingredient:dijon}} until smooth. Stir in {{ingredient:sauce-parsley}} and {{ingredient:pepper}}. Cover and refrigerate separately overnight."
+      ]
+    },
+    {
+      "title": "Bake and Serve",
+      "items": [
+        "Preheat the oven to 425°F on dry convection with a rack in the center. Line a rimmed sheet pan with fresh parchment. Use {{ingredient:oil}} for the parchment and cake tops, dividing it among batches.",
+        "Brush a thin film of oil over the parchment. Space the cold cakes at least an inch apart and lightly brush their tops. Bake one pan at a time, keeping the remaining cakes refrigerated.",
+        "Bake for about 10 to 15 minutes, checking at 10 minutes. Look for golden edges and a center temperature of 165°F. Insert the probe sideways into the center of several cakes. Continue baking as needed to reach temperature.",
+        "Let the cakes firm up on the pan for 2 minutes. Lift with a thin spatula and serve warm with the chilled rémoulade alongside, allowing about 1¼ teaspoons per cake."
+      ]
+    }
+  ]
+}
