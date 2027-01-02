@@ -9,7 +9,7 @@
   "ldlActive": false,
   "cScaleSummary": "C0 · Plain collards, olive oil, shallot, spices and vinegar contain no cholesterol.",
   "ldlActiveSummary": "A vegetable side with olive oil, without a substantial serving of beans or whole grains.",
-  "yield": 40,
+  "yield": 4,
   "yieldUnit": "side servings",
   "tags": [],
   "intro": "Sweet shallot and a hint of allspice soften the earthy flavor of these tender collard greens. Cider vinegar gives them a bright, tart finish, with a little warmth from red pepper flakes.",
@@ -19,7 +19,7 @@
       "items": [
         {
           "id": "greens",
-          "amount": 20,
+          "amount": 2,
           "unit": "cans",
           "item": "plain collard greens",
           "prep": "14 to 15 oz each"
@@ -31,28 +31,28 @@
       "items": [
         {
           "id": "oil",
-          "amount": 20,
+          "amount": 2,
           "unit": "tsp",
           "item": "extra-virgin olive oil",
           "prep": ""
         },
         {
           "id": "shallot",
-          "amount": 1.25,
-          "unit": "cups",
+          "amount": 2,
+          "unit": "tbsp",
           "item": "shallot",
           "prep": "finely diced"
         },
         {
           "id": "flakes",
-          "amount": 1,
-          "unit": "tsp",
+          "amount": 2,
+          "unit": "pinches",
           "item": "red pepper flakes",
-          "prep": "to taste"
+          "prep": "small, to taste"
         },
         {
           "id": "spice",
-          "amount": 0.625,
+          "amount": 0.0625,
           "unit": "tsp",
           "item": "ground allspice",
           "prep": ""
@@ -64,14 +64,14 @@
       "items": [
         {
           "id": "water",
-          "amount": 1.25,
-          "unit": "cups",
+          "amount": 2,
+          "unit": "tbsp",
           "item": "water",
           "prep": ""
         },
         {
           "id": "vinegar",
-          "amount": 20,
+          "amount": 2,
           "unit": "tsp",
           "item": "apple cider vinegar",
           "prep": "up to this amount"
@@ -80,27 +80,27 @@
     }
   ],
   "miseEnPlace": [
-    "Set a large colander over a bowl. Use a wide, heavy pot with a lid and enough room to turn the greens gently. For the base batch, use a 12-quart pot or divide all ingredients evenly between two 6-quart pots.",
-    "Dice the shallot finely. For the 20-can batch, measure ¼ cup plus 2 tbsp plus 2 tsp each of olive oil and cider vinegar, keeping them separate. Measure ½ tsp plus ⅛ tsp ground allspice."
+    "Set a sieve over a bowl and choose a wide pan with a lid.",
+    "Dice the shallot finely. A small pinch of ground allspice goes a long way."
   ],
   "stepGroups": [
     {
       "title": "Drain the greens",
       "items": [
-        "Drain {{quantity:greens}} plain collard greens in batches without pressing. Taste for salt and heat."
+        "Drain {{quantity:greens}} plain collard greens without pressing. Taste for salt and heat."
       ]
     },
     {
       "title": "Soften the shallot",
       "items": [
-        "Warm {{quantity:oil}} olive oil over medium-low heat. Cook {{quantity:shallot}} diced shallot until soft but not browned, stirring often. Start checking after 3 to 4 minutes. Stir in {{quantity:spice}} ground allspice and up to {{quantity:flakes}} red pepper flakes to taste for 15 to 20 seconds. If the greens already taste spicy, reserve the flakes for the finish."
+        "Warm {{quantity:oil}} olive oil over medium-low heat. Soften {{quantity:shallot}} diced shallot for 3 to 4 minutes without browning. Stir in {{quantity:spice}} ground allspice and {{quantity:flakes}} pepper flakes for 15 to 20 seconds. If the greens already taste spicy, reserve the flakes for the finish."
       ]
     },
     {
       "title": "Warm and season",
       "items": [
-        "Add {{quantity:water}} water and scrape up the shallots. Fold in the greens. Cover and heat through, turning gently from the bottom so the greens heat evenly. Uncover and evaporate excess water.",
-        "Measure {{quantity:vinegar}} cider vinegar. Off heat, fold in half, then add more a little at a time until bright. Add any reserved pepper flakes to taste. Taste for salt and serve with a slotted spoon."
+        "Add {{quantity:water}} water and scrape up the shallots. Fold in the greens. Cover and heat through, turning gently. Uncover and evaporate excess water.",
+        "Measure {{quantity:vinegar}} cider vinegar. Off heat, fold in half, then add more a little at a time until bright. Taste for salt and serve with a slotted spoon."
       ]
     }
   ]
